@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 12:02",
+ "updated": "2026-12-01 13:44",
  "first_run": false,
  "budget_usd": 25000,
  "rule": "first seen in the last 24 hours, build score in top 20% of class, price at or under fair, at most $25000",
@@ -10,8 +10,8 @@
    "cls": "Warrior",
    "ps": 622048,
    "build_score": 83,
-   "usd": 2468,
-   "fair_usd": 2480,
+   "usd": 2471,
+   "fair_usd": 2483,
    "pct_under": 0.5,
    "usd_under": 12,
    "link": "https://nft.hofgamer.com/mir4/nft/2376900"
@@ -22,8 +22,8 @@
    "cls": "Lancer",
    "ps": 560832,
    "build_score": 63,
-   "usd": 1097,
-   "fair_usd": 1247,
+   "usd": 1098,
+   "fair_usd": 1248,
    "pct_under": 12.0,
    "usd_under": 150,
    "link": "https://nft.hofgamer.com/mir4/nft/2376950"
