@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 02:20",
+ "updated": "2026-12-01 03:08",
  "first_run": false,
  "budget_usd": 25000,
  "rule": "first seen in the last 24 hours, build score in top 20% of class, price at or under fair, at most $25000",
@@ -10,10 +10,10 @@
    "cls": "Warrior",
    "ps": 800763,
    "build_score": 100,
-   "usd": 10451,
-   "fair_usd": 12338,
+   "usd": 10425,
+   "fair_usd": 12308,
    "pct_under": 15.3,
-   "usd_under": 1888,
+   "usd_under": 1883,
    "link": "https://nft.hofgamer.com/mir4/nft/2376757"
   }
  ]
