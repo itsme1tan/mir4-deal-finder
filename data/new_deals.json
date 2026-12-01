@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 07:54",
+ "updated": "2026-12-01 08:29",
  "first_run": false,
  "budget_usd": 25000,
  "rule": "first seen in the last 24 hours, build score in top 20% of class, price at or under fair, at most $25000",
@@ -10,10 +10,10 @@
    "cls": "Warrior",
    "ps": 800763,
    "build_score": 100,
-   "usd": 10493,
-   "fair_usd": 12434,
+   "usd": 10446,
+   "fair_usd": 12378,
    "pct_under": 15.6,
-   "usd_under": 1941,
+   "usd_under": 1932,
    "link": "https://nft.hofgamer.com/mir4/nft/2376757"
   },
   {
@@ -22,10 +22,10 @@
    "cls": "Darkist",
    "ps": 639952,
    "build_score": 89,
-   "usd": 2209,
-   "fair_usd": 2248,
+   "usd": 2199,
+   "fair_usd": 2238,
    "pct_under": 1.7,
-   "usd_under": 39,
+   "usd_under": 38,
    "link": "https://nft.hofgamer.com/mir4/nft/2376940"
   },
   {
@@ -34,11 +34,23 @@
    "cls": "Warrior",
    "ps": 622048,
    "build_score": 83,
-   "usd": 2485,
-   "fair_usd": 2508,
+   "usd": 2474,
+   "fair_usd": 2497,
    "pct_under": 0.9,
    "usd_under": 23,
    "link": "https://nft.hofgamer.com/mir4/nft/2376900"
+  },
+  {
+   "id": 2376950,
+   "name": "名入堂龙哥",
+   "cls": "Lancer",
+   "ps": 560832,
+   "build_score": 63,
+   "usd": 1100,
+   "fair_usd": 1256,
+   "pct_under": 12.5,
+   "usd_under": 157,
+   "link": "https://nft.hofgamer.com/mir4/nft/2376950"
   }
  ]
 }
