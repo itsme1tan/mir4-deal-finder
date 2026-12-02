@@ -1,32 +1,7 @@
 {
- "updated": "2026-12-01 20:24",
+ "updated": "2026-12-02 14:48",
  "first_run": false,
  "budget_usd": 25000,
  "rule": "first seen in the last 24 hours, build score in top 20% of class, price at or under fair, at most $25000",
- "deals": [
-  {
-   "id": 2376900,
-   "name": "Sil ツ",
-   "cls": "Warrior",
-   "ps": 622048,
-   "build_score": 83,
-   "usd": 2463,
-   "fair_usd": 2498,
-   "pct_under": 1.4,
-   "usd_under": 35,
-   "link": "https://nft.hofgamer.com/mir4/nft/2376900"
-  },
-  {
-   "id": 2376950,
-   "name": "名入堂龙哥",
-   "cls": "Lancer",
-   "ps": 560832,
-   "build_score": 61,
-   "usd": 1094,
-   "fair_usd": 1260,
-   "pct_under": 13.2,
-   "usd_under": 166,
-   "link": "https://nft.hofgamer.com/mir4/nft/2376950"
-  }
- ]
+ "deals": []
 }
