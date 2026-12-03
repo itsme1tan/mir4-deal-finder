@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-02 14:48",
+ "updated": "2026-12-02 15:57",
  "first_run": false,
  "budget_usd": 25000,
  "rule": "first seen in the last 24 hours, build score in top 20% of class, price at or under fair, at most $25000",
- "deals": []
+ "deals": [
+  {
+   "id": 2377156,
+   "name": "TNT Qwarrior",
+   "cls": "Sorcerer",
+   "ps": 705366,
+   "build_score": 96,
+   "usd": 3984,
+   "fair_usd": 4157,
+   "pct_under": 4.1,
+   "usd_under": 172,
+   "link": "https://nft.hofgamer.com/mir4/nft/2377156"
+  }
+ ]
 }
