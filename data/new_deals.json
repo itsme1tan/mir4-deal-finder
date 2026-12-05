@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-05 08:54",
+ "updated": "2026-12-05 10:53",
  "first_run": false,
  "budget_usd": 25000,
  "rule": "first seen in the last 24 hours, build score in top 20% of class, price at or under fair, at most $25000",
- "deals": []
+ "deals": [
+  {
+   "id": 2377621,
+   "name": "福花仔",
+   "cls": "Arbalist",
+   "ps": 734834,
+   "build_score": 99,
+   "usd": 6346,
+   "fair_usd": 6456,
+   "pct_under": 1.7,
+   "usd_under": 109,
+   "link": "https://nft.hofgamer.com/mir4/nft/2377621"
+  }
+ ]
 }
