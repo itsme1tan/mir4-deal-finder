@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06 07:06",
+ "updated": "2026-12-06 08:37",
  "first_run": false,
  "budget_usd": 25000,
  "rule": "first seen in the last 24 hours, build score in top 20% of class, price at or under fair, at most $25000",
@@ -10,8 +10,8 @@
    "cls": "Arbalist",
    "ps": 734834,
    "build_score": 99,
-   "usd": 6345,
-   "fair_usd": 6599,
+   "usd": 6354,
+   "fair_usd": 6608,
    "pct_under": 3.8,
    "usd_under": 254,
    "link": "https://nft.hofgamer.com/mir4/nft/2377621"
