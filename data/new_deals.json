@@ -1,31 +1,19 @@
 {
- "updated": "2026-12-07 06:31",
+ "updated": "2026-12-07 07:18",
  "first_run": false,
  "budget_usd": 25000,
  "rule": "first seen in the last 24 hours, build score in top 20% of class, price at or under fair, at most $25000",
  "deals": [
-  {
-   "id": 2377972,
-   "name": "Trade2sphere",
-   "cls": "Arbalist",
-   "ps": 643171,
-   "build_score": 90,
-   "usd": 2727,
-   "fair_usd": 2729,
-   "pct_under": 0.1,
-   "usd_under": 2,
-   "link": "https://nft.hofgamer.com/mir4/nft/2377972"
-  },
   {
    "id": 2377967,
    "name": "UNF DereClep",
    "cls": "Arbalist",
    "ps": 662727,
    "build_score": 90,
-   "usd": 3001,
-   "fair_usd": 3175,
-   "pct_under": 5.5,
-   "usd_under": 175,
+   "usd": 3012,
+   "fair_usd": 3165,
+   "pct_under": 4.8,
+   "usd_under": 153,
    "link": "https://nft.hofgamer.com/mir4/nft/2377967"
   }
  ]
