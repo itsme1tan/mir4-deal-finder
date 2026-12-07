@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-07",
+  "emoji": "🛍️",
+  "text": "New Shop browser page (Tools menu > Shop browser). Browse the in-game MIR4 shop by section, search an item to see every box that has it, filter by price, sold out and 1+1, and open a box for its contents. Pick how many to buy to see the total cost and items, build a cart that remembers your picks, and use the budget planner to see what is left. Boxes with unknown contents say so.",
+  "ts": "2026-12-07T12:27:49-08:00"
+ },
+ {
   "date": "2026-11-24",
   "emoji": "💵",
   "text": "Browse has a price range filter. Set Min $ and Max $ in USD or WEMIX, or tap Under $1k, $1k-5k, $5k-10k or $10k-25k. Tap the active chip to clear it. It works with the other filters and can be shared in a link.",

@@ -1,0 +1,1570 @@
+{
+ "captured": "2026-12-07T07:07:00-08:00",
+ "game": "MIR4 Global",
+ "character": "Juan (Kaizen clan leader)",
+ "currency": "USD",
+ "tabs": [
+  "5th Anniversary Special Price",
+  "5th Anniversary Limited",
+  "Monthly Package"
+ ],
+ "boxes": [
+  {
+   "id": "lim-badge-1",
+   "tab": "5th Anniversary Limited",
+   "name": "Limited Special Price: Yellow Dragon Wayfarer's Badge I",
+   "price_usd": 9.99,
+   "limit_type": "Character Limited",
+   "limit_max": 2,
+   "purchased": 0,
+   "sold_out": false,
+   "one_plus_one": false,
+   "one_plus_one_inferred": false,
+   "badge": "NEW",
+   "time_left": "5 w 2 d (ends ~Jan 13-14, 2027)",
+   "level_req": null,
+   "contents": [
+    {
+     "item": "Gold",
+     "qty": 405
+    },
+    {
+     "item": "Yellow Dragon Wayfarer's Badge",
+     "qty": 100
+    }
+   ],
+   "contents_known": true,
+   "source": "MIR4Shots/MIR4_2026-12-07_07-06-49.png",
+   "note": null,
+   "price_greyed": false,
+   "image": "images/lim-badge-1.png"
+  },
+  {
+   "id": "lim-badge-2",
+   "tab": "5th Anniversary Limited",
+   "name": "Limited Special Price: Yellow Dragon Wayfarer's Badge II",
+   "price_usd": 49.99,
+   "limit_type": "Character Limited",
+   "limit_max": 5,
+   "purchased": 0,
+   "sold_out": false,
+   "one_plus_one": false,
+   "one_plus_one_inferred": false,
+   "badge": "NEW",
+   "time_left": "5 w 2 d (ends ~Jan 13-14, 2027)",
+   "level_req": null,
+   "contents": [
+    {
+     "item": "Gold",
+     "qty": 2040
+    },
+    {
+     "item": "Yellow Dragon Wayfarer's Badge",
+     "qty": 200
+    },
+    {
+     "item": "[E] Gold Goblin Sack",
+     "qty": 1
+    }
+   ],
+   "contents_known": true,
+   "source": "MIR4Shots/MIR4_2026-12-07_07-07-26.png",
+   "note": null,
+   "price_greyed": false,
+   "image": "images/lim-badge-2.png"
+  },
+  {
+   "id": "lim-badge-3",
+   "tab": "5th Anniversary Limited",
+   "name": "Limited Special Price: Yellow Dragon Wayfarer's Badge III",
+   "price_usd": 99.99,
+   "limit_type": "Character Limited",
+   "limit_max": 10,
+   "purchased": 0,
+   "sold_out": false,
+   "one_plus_one": false,
+   "one_plus_one_inferred": false,
+   "badge": "NEW",
+   "time_left": "5 w 2 d (ends ~Jan 13-14, 2027)",
+   "level_req": null,
+   "contents": [
+    {
+     "item": "Gold",
+     "qty": 4100
+    },
+    {
+     "item": "Yellow Dragon Wayfarer's Badge",
+     "qty": 400
+    },
+    {
+     "item": "[L] Gold Goblin Sack",
+     "qty": 1
+    }
+   ],
+   "contents_known": true,
+   "source": "MIR4Shots/MIR4_2026-12-07_07-06-50.png",
+   "note": null,
+   "price_greyed": false,
+   "image": "images/lim-badge-3.png"
+  },
+  {
+   "id": "lim-da-stone",
+   "tab": "5th Anniversary Limited",
+   "name": "5th Anniversary Limited: [L] Dragon Artifact Enhancement Stone",
+   "price_usd": 9.99,
+   "limit_type": "Character Weekly",
+   "limit_max": 3,
+   "purchased": 0,
+   "sold_out": false,
+   "one_plus_one": false,
+   "one_plus_one_inferred": false,
+   "badge": "SALE",
+   "time_left": "3 w 2 d (ends ~Dec 30-31, 2026)",
+   "level_req": null,
+   "contents": [
+    {
+     "item": "Gold",
+     "qty": 405
+    },
+    {
+     "item": "[L] Dragon Artifact Enhancement Stone",
+     "qty": 4
+    },
+    {
+     "item": "[L] Dragon Oil of Blessing",
+     "qty": 1
+    }
+   ],
+   "contents_known": true,
+   "source": "MIR4Shots/MIR4_2026-12-07_07-06-51.png",
+   "note": null,
+   "price_greyed": false,
+   "image": "images/lim-da-stone.png"
+  },
+  {
+   "id": "lim-divine-shard",
+   "tab": "5th Anniversary Limited",
+   "name": "5th Anniversary Limited: [L] Divine Dragon's Enhancement Stone Shard",
+   "price_usd": 49.99,
+   "limit_type": "Character Limited",
+   "limit_max": 4,
+   "purchased": 0,
+   "sold_out": false,
+   "one_plus_one": false,
+   "one_plus_one_inferred": false,
+   "badge": "SALE",
+   "time_left": "3 w 2 d (ends ~Dec 30-31, 2026)",
+   "level_req": null,
+   "contents": [
+    {
+     "item": "Gold",
+     "qty": 2040
+    },
+    {
+     "item": "[E] Gold Goblin Sack",
+     "qty": 2
+    },
+    {
+     "item": "Legendary Divine Dragon's Enhancement Stone Shard",
+     "qty": 15
+    }
+   ],
+   "contents_known": true,
+   "source": "MIR4Shots/MIR4_2026-12-07_07-07-24.png",
+   "note": null,
+   "price_greyed": false,
+   "image": "images/lim-divine-shard.png"
+  },
+  {
+   "id": "lim-dragon-breath",
+   "tab": "5th Anniversary Limited",
+   "name": "5th Anniversary Limited: [E] Dragon Breath",
+   "price_usd": 29.99,
+   "limit_type": "Character Weekly",
+   "limit_max": 3,
+   "purchased": 0,
+   "sold_out": false,
+   "one_plus_one": false,
+   "one_plus_one_inferred": false,
+   "badge": "SALE",
+   "time_left": "3 w 2 d (ends ~Dec 30-31, 2026)",
+   "level_req": null,
+   "contents": [
+    {
+     "item": "Gold",
+     "qty": 1220
+    },
+    {
+     "item": "[E] Dragon Breath",
+     "qty": 30
+    }
+   ],
+   "contents_known": true,
+   "source": "MIR4Shots/MIR4_2026-12-07_07-07-22.png",
+   "note": null,
+   "price_greyed": false,
+   "image": "images/lim-dragon-breath.png"
+  },
+  {
+   "id": "lim-noirsoul",
+   "tab": "5th Anniversary Limited",
+   "name": "5th Anniversary Limited: [E] Noirsoul Herb",
+   "price_usd": 9.99,
+   "limit_type": "Character Weekly",
+   "limit_max": 2,
+   "purchased": 0,
+   "sold_out": false,
+   "one_plus_one": true,
+   "one_plus_one_inferred": false,
+   "badge": "NEW",
+   "time_left": "3 w 2 d (ends ~Dec 30-31, 2026)",
+   "level_req": null,
+   "contents": [
+    {
+     "item": "Gold",
+     "qty": 405
+    },
+    {
+     "item": "Gold",
+     "qty": 405
+    },
+    {
+     "item": "[E] Noirsoul Herb",
+     "qty": 6
+    }
+   ],
+   "contents_known": true,
+   "source": "MIR4Shots/MIR4_2026-12-07_07-06-54.png",
+   "note": null,
+   "price_greyed": false,
+   "image": "images/lim-noirsoul.png"
+  },
+  {
+   "id": "lim-constitution",
+   "tab": "5th Anniversary Limited",
+   "name": "5th Anniversary Limited: Constitution Enhancement",
+   "price_usd": 9.99,
+   "limit_type": "Character Weekly",
+   "limit_max": 1,
+   "purchased": 0,
+   "sold_out": false,
+   "one_plus_one": true,
+   "one_plus_one_inferred": false,
+   "badge": "NEW",
+   "time_left": "3 w 2 d (ends ~Dec 30-31, 2026)",
+   "level_req": null,
+   "contents": [
+    {
+     "item": "Gold",
+     "qty": 405
+    },
+    {
+     "item": "Gold",
+     "qty": 405
+    },
+    {
+     "item": "[L] Herb Leaf",
+     "qty": 100
+    },
+    {
+     "item": "[L] Reishi",
+     "qty": 100
+    },
+    {
+     "item": "[L] Herb Root",
+     "qty": 100
+    }
+   ],
+   "contents_known": true,
+   "source": "MIR4Shots/MIR4_2026-12-07_07-07-20.png",
+   "note": null,
+   "price_greyed": false,
+   "image": "images/lim-constitution.png"
+  },
+  {
+   "id": "lim-material-box",
+   "tab": "5th Anniversary Limited",
+   "name": "5th Anniversary Limited: [L] Material Box",
+   "price_usd": 49.99,
+   "limit_type": "Character Weekly",
+   "limit_max": 2,
+   "purchased": 0,
+   "sold_out": false,
+   "one_plus_one": true,
+   "one_plus_one_inferred": false,
+   "badge": "NEW",
+   "time_left": "3 w 2 d (ends ~Dec 30-31, 2026)",
+   "level_req": null,
+   "contents": [
+    {
+     "item": "Gold",
+     "qty": 2040
+    },
+    {
+     "item": "Gold",
+     "qty": 2040
+    },
+    {
+     "item": "[L] Material Selection Box",
+     "qty": 200
+    }
+   ],
+   "contents_known": true,
+   "source": "MIR4Shots/MIR4_2026-12-07_07-06-56.png",
+   "note": null,
+   "price_greyed": false,
+   "image": "images/lim-material-box.png"
+  },
+  {
+   "id": "lim-ds-1",
+   "tab": "5th Anniversary Limited",
+   "name": "5th Anniversary Limited: Dragonsteel Box I",
+   "price_usd": 9.99,
+   "limit_type": "Character Limited",
+   "limit_max": 2,
+   "purchased": 0,
+   "sold_out": false,
+   "one_plus_one": true,
+   "one_plus_one_inferred": false,
+   "badge": "NEW",
+   "time_left": "3 w 2 d (ends ~Dec 30-31, 2026)",
+   "level_req": null,
+   "contents": [
+    {
+     "item": "Gold",
+     "qty": 405
+    },
+    {
+     "item": "Gold",
+     "qty": 405
+    },
+    {
+     "item": "[E] Dragonsteel Box",
+     "qty": 1
+    },
+    {
+     "item": "Dragonsteel Lucky Box",
+     "qty": 2
+    }
+   ],
+   "contents_known": true,
+   "source": "MIR4Shots/MIR4_2026-12-07_07-07-18.png",
+   "note": null,
+   "price_greyed": false,
+   "image": "images/lim-ds-1.png"
+  },
+  {
+   "id": "lim-ds-2",
+   "tab": "5th Anniversary Limited",
+   "name": "5th Anniversary Limited: Dragonsteel Box II",
+   "price_usd": 29.99,
+   "limit_type": "Character Limited",
+   "limit_max": 2,
+   "purchased": 0,
+   "sold_out": false,
+   "one_plus_one": true,
+   "one_plus_one_inferred": false,
+   "badge": "NEW",
+   "time_left": "3 w 2 d (ends ~Dec 30-31, 2026)",
+   "level_req": null,
+   "contents": [
+    {
+     "item": "Gold",
+     "qty": 1220
+    },
+    {
+     "item": "Gold",
+     "qty": 1220
+    },
+    {
+     "item": "[E] Dragonsteel Box",
+     "qty": 4
+    }
+   ],
+   "contents_known": true,
+   "source": "MIR4Shots/MIR4_2026-12-07_07-06-58-2.png",
+   "note": null,
+   "price_greyed": false,
+   "image": "images/lim-ds-2.png"
+  },
+  {
+   "id": "lim-ds-3",
+   "tab": "5th Anniversary Limited",
+   "name": "5th Anniversary Limited: Dragonsteel Box III",
+   "price_usd": 49.99,
+   "limit_type": "Character Limited",
+   "limit_max": 2,
+   "purchased": 0,
+   "sold_out": false,
+   "one_plus_one": true,
+   "one_plus_one_inferred": false,
+   "badge": "NEW",
+   "time_left": "3 w 2 d (ends ~Dec 30-31, 2026)",
+   "level_req": null,
+   "contents": [
+    {
+     "item": "Gold",
+     "qty": 2040
+    },
+    {
+     "item": "Gold",
+     "qty": 2040
+    },
+    {
+     "item": "[E] Dragonsteel Box",
+     "qty": 6
+    }
+   ],
+   "contents_known": true,
+   "source": "MIR4Shots/MIR4_2026-12-07_07-07-17.png",
+   "note": null,
+   "price_greyed": false,
+   "image": "images/lim-ds-3.png"
+  },
+  {
+   "id": "lim-ds-4",
+   "tab": "5th Anniversary Limited",
+   "name": "5th Anniversary Limited: Dragonsteel Box IV",
+   "price_usd": 99.99,
+   "limit_type": "Character Limited",
+   "limit_max": 2,
+   "purchased": 0,
+   "sold_out": false,
+   "one_plus_one": true,
+   "one_plus_one_inferred": false,
+   "badge": "NEW",
+   "time_left": "3 w 2 d (ends ~Dec 30-31, 2026)",
+   "level_req": null,
+   "contents": [
+    {
+     "item": "Gold",
+     "qty": 4100
+    },
+    {
+     "item": "Gold",
+     "qty": 4100
+    },
+    {
+     "item": "[E] Dragonsteel Box",
+     "qty": 12
+    }
+   ],
+   "contents_known": true,
+   "source": "MIR4Shots/MIR4_2026-12-07_07-07-00.png",
+   "note": null,
+   "price_greyed": false,
+   "image": "images/lim-ds-4.png"
+  },
+  {
+   "id": "lim-twilight-red",
+   "tab": "5th Anniversary Limited",
+   "name": "Twilight Red Codex Badge",
+   "price_usd": 9.99,
+   "limit_type": "Server Limited",
+   "limit_max": 2,
+   "purchased": 0,
+   "sold_out": false,
+   "one_plus_one": false,
+   "one_plus_one_inferred": false,
+   "badge": "NEW",
+   "time_left": "3 w 2 d (ends ~Dec 30-31, 2026)",
+   "level_req": null,
+   "contents": [
+    {
+     "item": "Gold",
+     "qty": 405
+    },
+    {
+     "item": "[UC] Gold Goblin Sack",
+     "qty": 1
+    },
+    {
+     "item": "Twilight Red Codex Badge",
+     "qty": 1
+    }
+   ],
+   "contents_known": true,
+   "source": "MIR4Shots/MIR4_2026-12-07_07-07-02.png",
+   "note": null,
+   "price_greyed": false,
+   "image": "images/lim-twilight-red.png"
+  },
+  {
+   "id": "lim-twilight-blue",
+   "tab": "5th Anniversary Limited",
+   "name": "Twilight Blue Codex Badge",
+   "price_usd": 9.99,
+   "limit_type": "Server Limited",
+   "limit_max": 2,
+   "purchased": 0,
+   "sold_out": false,
+   "one_plus_one": false,
+   "one_plus_one_inferred": false,
+   "badge": "NEW",
+   "time_left": "3 w 2 d (ends ~Dec 30-31, 2026)",
+   "level_req": null,
+   "contents": [
+    {
+     "item": "Gold",
+     "qty": 405
+    },
+    {
+     "item": "[UC] Gold Goblin Sack",
+     "qty": 1
+    },
+    {
+     "item": "Twilight Blue Codex Badge",
+     "qty": 1
+    }
+   ],
+   "contents_known": true,
+   "source": "MIR4Shots/MIR4_2026-12-07_07-07-15.png",
+   "note": null,
+   "price_greyed": false,
+   "image": "images/lim-twilight-blue.png"
+  },
+  {
+   "id": "lim-tag-1",
+   "tab": "5th Anniversary Limited",
+   "name": "5th Anniversary Limited: Mission Tag I",
+   "price_usd": 4.99,
+   "limit_type": "Level requirement",
+   "limit_max": null,
+   "purchased": null,
+   "sold_out": false,
+   "one_plus_one": false,
+   "one_plus_one_inferred": false,
+   "badge": "NEW",
+   "time_left": "3 w 2 d (ends ~Dec 30-31, 2026)",
+   "level_req": 100,
+   "contents": [
+    {
+     "item": "Mission Tag (7 Days)",
+     "qty": 1
+    }
+   ],
+   "contents_known": true,
+   "source": "MIR4Shots/MIR4_2026-12-07_07-07-13.png",
+   "note": null,
+   "price_greyed": true,
+   "image": "images/lim-tag-1.png"
+  },
+  {
+   "id": "lim-tag-2",
+   "tab": "5th Anniversary Limited",
+   "name": "5th Anniversary Limited: Mission Tag II",
+   "price_usd": 9.99,
+   "limit_type": "Level requirement",
+   "limit_max": null,
+   "purchased": null,
+   "sold_out": false,
+   "one_plus_one": false,
+   "one_plus_one_inferred": false,
+   "badge": "NEW",
+   "time_left": "3 w 2 d (ends ~Dec 30-31, 2026)",
+   "level_req": 100,
+   "contents": [
+    {
+     "item": "Gold",
+     "qty": 405
+    },
+    {
+     "item": "Mission Tag (15 Days)",
+     "qty": 1
+    }
+   ],
+   "contents_known": true,
+   "source": "MIR4Shots/MIR4_2026-12-07_07-07-04.png",
+   "note": null,
+   "price_greyed": true,
+   "image": "images/lim-tag-2.png"
+  },
+  {
+   "id": "lim-tag-3",
+   "tab": "5th Anniversary Limited",
+   "name": "5th Anniversary Limited: Mission Tag III",
+   "price_usd": 29.99,
+   "limit_type": "Level requirement",
+   "limit_max": null,
+   "purchased": null,
+   "sold_out": false,
+   "one_plus_one": false,
+   "one_plus_one_inferred": false,
+   "badge": "NEW",
+   "time_left": "3 w 2 d (ends ~Dec 30-31, 2026)",
+   "level_req": 100,
+   "contents": [
+    {
+     "item": "Gold",
+     "qty": 1220
+    },
+    {
+     "item": "Mission Tag (30 Days)",
+     "qty": 1
+    },
+    {
+     "item": "Fissured Portal Ticket Selection Box",
+     "qty": 5
+    },
+    {
+     "item": "Expedition Participation Ticket",
+     "qty": 4
+    },
+    {
+     "item": "Water of Life",
+     "qty": 3
+    }
+   ],
+   "contents_known": true,
+   "source": "MIR4Shots/MIR4_2026-12-07_07-07-11.png",
+   "note": null,
+   "price_greyed": true,
+   "image": "images/lim-tag-3.png"
+  },
+  {
+   "id": "lim-divine-anvil",
+   "tab": "5th Anniversary Limited",
+   "name": "5th Anniversary Limited: [L] Divine Anvil",
+   "price_usd": 9.99,
+   "limit_type": "Level requirement",
+   "limit_max": null,
+   "purchased": null,
+   "sold_out": false,
+   "one_plus_one": false,
+   "one_plus_one_inferred": false,
+   "badge": "NEW",
+   "time_left": "3 w 2 d (ends ~Dec 30-31, 2026)",
+   "level_req": 120,
+   "contents": [
+    {
+     "item": "Gold",
+     "qty": 405
+    },
+    {
+     "item": "[L] Divine Anvil",
+     "qty": 3
+    }
+   ],
+   "contents_known": true,
+   "source": "MIR4Shots/MIR4_2026-12-07_07-07-05.png",
+   "note": null,
+   "price_greyed": true,
+   "image": "images/lim-divine-anvil.png"
+  },
+  {
+   "id": "lim-warehouse",
+   "tab": "5th Anniversary Limited",
+   "name": "5th Anniversary Limited: Warehouse Exchange Ticket",
+   "price_usd": 9.99,
+   "limit_type": "Character Limited",
+   "limit_max": 1,
+   "purchased": 1,
+   "sold_out": true,
+   "one_plus_one": false,
+   "one_plus_one_inferred": false,
+   "badge": "NEW",
+   "time_left": "3 w 2 d (ends ~Dec 30-31, 2026)",
+   "level_req": null,
+   "contents": [
+    {
+     "item": "50-Slot Private Warehouse Expansion Ticket",
+     "qty": 1
+    }
+   ],
+   "contents_known": true,
+   "source": "MIR4Shots/MIR4_2026-12-07_07-07-08.png",
+   "note": null,
+   "price_greyed": false,
+   "image": "images/lim-warehouse.png"
+  },
+  {
+   "id": "lim-bag",
+   "tab": "5th Anniversary Limited",
+   "name": "5th Anniversary Limited: Bag Exchange Ticket",
+   "price_usd": 9.99,
+   "limit_type": "Character Limited",
+   "limit_max": 1,
+   "purchased": 1,
+   "sold_out": true,
+   "one_plus_one": false,
+   "one_plus_one_inferred": false,
+   "badge": "NEW",
+   "time_left": "3 w 2 d (ends ~Dec 30-31, 2026)",
+   "level_req": null,
+   "contents": [
+    {
+     "item": "50-Slot Bag Expansion Ticket",
+     "qty": 1
+    }
+   ],
+   "contents_known": true,
+   "source": "MIR4Shots/MIR4_2026-12-07_07-07-09-2.png",
+   "note": null,
+   "price_greyed": false,
+   "image": "images/lim-bag.png"
+  },
+  {
+   "id": "sp-training-1",
+   "tab": "5th Anniversary Special Price",
+   "name": "Training Material I",
+   "price_usd": 49.99,
+   "limit_type": "Character Limited",
+   "limit_max": 4,
+   "purchased": 0,
+   "sold_out": false,
+   "one_plus_one": true,
+   "one_plus_one_inferred": true,
+   "badge": null,
+   "time_left": "3 w 2 d (ends ~Dec 30-31, 2026)",
+   "level_req": null,
+   "contents": [
+    {
+     "item": "Gold",
+     "qty": 2040
+    },
+    {
+     "item": "Gold",
+     "qty": 2040
+    },
+    {
+     "item": "[E] Panax/Azureum Fluid Selection Box",
+     "qty": 20
+    },
+    {
+     "item": "[L] Herbalist Hong Box",
+     "qty": 6
+    },
+    {
+     "item": "5th Anniversary Thank-You Rice Cake Pastry",
+     "qty": 2
+    }
+   ],
+   "contents_known": true,
+   "img": null,
+   "source": "chat attachments (20 shots), not retained on box",
+   "note": "Read from chat screenshots on Dec 7, 2026; 1+1 inferred from doubled Gold; no box art captured",
+   "price_greyed": false,
+   "image": null
+  },
+  {
+   "id": "sp-training-2",
+   "tab": "5th Anniversary Special Price",
+   "name": "Training Material II",
+   "price_usd": 99.99,
+   "limit_type": "Character Limited",
+   "limit_max": 4,
+   "purchased": 0,
+   "sold_out": false,
+   "one_plus_one": true,
+   "one_plus_one_inferred": true,
+   "badge": null,
+   "time_left": "3 w 2 d (ends ~Dec 30-31, 2026)",
+   "level_req": null,
+   "contents": [
+    {
+     "item": "Gold",
+     "qty": 4100
+    },
+    {
+     "item": "Gold",
+     "qty": 4100
+    },
+    {
+     "item": "[E] Panax/Azureum Fluid Selection Box",
+     "qty": 40
+    },
+    {
+     "item": "[L] Herbalist Hong Box",
+     "qty": 12
+    },
+    {
+     "item": "5th Anniversary Thank-You Rice Cake Pastry",
+     "qty": 3
+    }
+   ],
+   "contents_known": true,
+   "img": null,
+   "source": "chat attachments (20 shots), not retained on box",
+   "note": "Read from chat screenshots on Dec 7, 2026; 1+1 inferred from doubled Gold; no box art captured",
+   "price_greyed": false,
+   "image": null
+  },
+  {
+   "id": "sp-noirsoul",
+   "tab": "5th Anniversary Special Price",
+   "name": "Noirsoul Herb",
+   "price_usd": 29.99,
+   "limit_type": "Character Limited",
+   "limit_max": 4,
+   "purchased": 0,
+   "sold_out": false,
+   "one_plus_one": true,
+   "one_plus_one_inferred": true,
+   "badge": null,
+   "time_left": "3 w 2 d (ends ~Dec 30-31, 2026)",
+   "level_req": null,
+   "contents": [
+    {
+     "item": "Gold",
+     "qty": 1220
+    },
+    {
+     "item": "Gold",
+     "qty": 1220
+    },
+    {
+     "item": "[E] Noirsoul Herb",
+     "qty": 10
+    },
+    {
+     "item": "[L] Noirsoul Herb",
+     "qty": 1
+    },
+    {
+     "item": "5th Anniversary Thank-You Rice Cake Pastry",
+     "qty": 1
+    }
+   ],
+   "contents_known": true,
+   "img": null,
+   "source": "chat attachments (20 shots), not retained on box",
+   "note": "Read from chat screenshots on Dec 7, 2026; 1+1 inferred from doubled Gold; no box art captured",
+   "price_greyed": false,
+   "image": null
+  },
+  {
+   "id": "sp-dragonsteel",
+   "tab": "5th Anniversary Special Price",
+   "name": "[E] Dragonsteel Box",
+   "price_usd": 49.99,
+   "limit_type": "Character Limited",
+   "limit_max": 4,
+   "purchased": 3,
+   "sold_out": false,
+   "one_plus_one": true,
+   "one_plus_one_inferred": true,
+   "badge": null,
+   "time_left": "3 w 2 d (ends ~Dec 30-31, 2026)",
+   "level_req": null,
+   "contents": [
+    {
+     "item": "Gold",
+     "qty": 2040
+    },
+    {
+     "item": "Gold",
+     "qty": 2040
+    },
+    {
+     "item": "[E] Dragonsteel Box",
+     "qty": 5
+    },
+    {
+     "item": "[L] Dragon Artifact Enhancement Stone",
+     "qty": 5
+    },
+    {
+     "item": "5th Anniversary Thank-You Rice Cake Pastry",
+     "qty": 2
+    }
+   ],
+   "contents_known": true,
+   "img": null,
+   "source": "chat attachments (20 shots), not retained on box",
+   "note": "Read from chat screenshots on Dec 7, 2026; 1+1 inferred from doubled Gold; no box art captured",
+   "price_greyed": false,
+   "image": null
+  },
+  {
+   "id": "sp-da-material",
+   "tab": "5th Anniversary Special Price",
+   "name": "[L] Dragon Artifact Material",
+   "price_usd": 49.99,
+   "limit_type": "Character Limited",
+   "limit_max": 4,
+   "purchased": 0,
+   "sold_out": false,
+   "one_plus_one": false,
+   "one_plus_one_inferred": false,
+   "badge": null,
+   "time_left": "3 w 2 d (ends ~Dec 30-31, 2026)",
+   "level_req": null,
+   "contents": [
+    {
+     "item": "Gold",
+     "qty": 2040
+    },
+    {
+     "item": "[L] Dragon Artifact Material Selection Box",
+     "qty": 15
+    },
+    {
+     "item": "[L] Dragon Artifact Enhancement Stone",
+     "qty": 5
+    },
+    {
+     "item": "[L] Dragon Oil of Blessing",
+     "qty": 3
+    },
+    {
+     "item": "5th Anniversary Thank-You Rice Cake Pastry",
+     "qty": 2
+    }
+   ],
+   "contents_known": true,
+   "img": null,
+   "source": "chat attachments (20 shots), not retained on box",
+   "note": "Read from chat screenshots on Dec 7, 2026; 1+1 inferred from doubled Gold; no box art captured",
+   "price_greyed": false,
+   "image": null
+  },
+  {
+   "id": "sp-divine-da-stone",
+   "tab": "5th Anniversary Special Price",
+   "name": "[L] Divine Dragon's Dragon Artifact Enhancement Stone",
+   "price_usd": 49.99,
+   "limit_type": "Character Limited",
+   "limit_max": 4,
+   "purchased": 0,
+   "sold_out": false,
+   "one_plus_one": false,
+   "one_plus_one_inferred": false,
+   "badge": null,
+   "time_left": "3 w 2 d (ends ~Dec 30-31, 2026)",
+   "level_req": null,
+   "contents": [
+    {
+     "item": "Gold",
+     "qty": 2040
+    },
+    {
+     "item": "[L] Divine Dragon's Dragon Artifact Enhancement Stone Shard",
+     "qty": 15
+    },
+    {
+     "item": "[L] Dragon Oil of Blessing",
+     "qty": 3
+    },
+    {
+     "item": "5th Anniversary Thank-You Rice Cake Pastry",
+     "qty": 2
+    }
+   ],
+   "contents_known": true,
+   "img": null,
+   "source": "chat attachments (20 shots), not retained on box",
+   "note": "Read from chat screenshots on Dec 7, 2026; 1+1 inferred from doubled Gold; no box art captured",
+   "price_greyed": false,
+   "image": null
+  },
+  {
+   "id": "sp-ancient-tablet",
+   "tab": "5th Anniversary Special Price",
+   "name": "[L] Ancient Tablet",
+   "price_usd": 49.99,
+   "limit_type": "Character Limited",
+   "limit_max": 4,
+   "purchased": 0,
+   "sold_out": false,
+   "one_plus_one": true,
+   "one_plus_one_inferred": true,
+   "badge": null,
+   "time_left": "3 w 2 d (ends ~Dec 30-31, 2026)",
+   "level_req": null,
+   "contents": [
+    {
+     "item": "Gold",
+     "qty": 2040
+    },
+    {
+     "item": "Gold",
+     "qty": 2040
+    },
+    {
+     "item": "[L] Ancient Tablet",
+     "qty": 2
+    },
+    {
+     "item": "[E] Ancient Tablet Lucky Box",
+     "qty": 2
+    },
+    {
+     "item": "5th Anniversary Thank-You Rice Cake Pastry",
+     "qty": 2
+    }
+   ],
+   "contents_known": true,
+   "img": null,
+   "source": "chat attachments (20 shots), not retained on box",
+   "note": "Read from chat screenshots on Dec 7, 2026; 1+1 inferred from doubled Gold; no box art captured",
+   "price_greyed": false,
+   "image": null
+  },
+  {
+   "id": "sp-essence",
+   "tab": "5th Anniversary Special Price",
+   "name": "Black/White Dragon's Essence",
+   "price_usd": 29.99,
+   "limit_type": "Character Limited",
+   "limit_max": 4,
+   "purchased": 0,
+   "sold_out": false,
+   "one_plus_one": true,
+   "one_plus_one_inferred": true,
+   "badge": null,
+   "time_left": "3 w 2 d (ends ~Dec 30-31, 2026)",
+   "level_req": null,
+   "contents": [
+    {
+     "item": "Gold",
+     "qty": 1220
+    },
+    {
+     "item": "Gold",
+     "qty": 1220
+    },
+    {
+     "item": "Black/White Dragon's Essence Selection Box",
+     "qty": 5
+    },
+    {
+     "item": "5th Anniversary Thank-You Rice Cake Pastry",
+     "qty": 1
+    }
+   ],
+   "contents_known": true,
+   "img": null,
+   "source": "chat attachments (20 shots), not retained on box",
+   "note": "Read from chat screenshots on Dec 7, 2026; 1+1 inferred from doubled Gold; no box art captured",
+   "price_greyed": false,
+   "image": null
+  },
+  {
+   "id": "sp-gold-goblin",
+   "tab": "5th Anniversary Special Price",
+   "name": "[E] Gold Goblin (Lv. 100+)",
+   "price_usd": 99.99,
+   "limit_type": "Level requirement",
+   "limit_max": null,
+   "purchased": null,
+   "sold_out": false,
+   "one_plus_one": true,
+   "one_plus_one_inferred": true,
+   "badge": null,
+   "time_left": "3 w 2 d (ends ~Dec 30-31, 2026)",
+   "level_req": 100,
+   "contents": [
+    {
+     "item": "Gold",
+     "qty": 4100
+    },
+    {
+     "item": "Gold",
+     "qty": 4100
+    },
+    {
+     "item": "[E] Gold Goblin",
+     "qty": 100
+    },
+    {
+     "item": "5th Anniversary Thank-You Rice Cake Pastry",
+     "qty": 3
+    }
+   ],
+   "contents_known": true,
+   "img": null,
+   "source": "chat attachments (20 shots), not retained on box",
+   "note": "Read from chat screenshots on Dec 7, 2026; 1+1 inferred from doubled Gold; no box art captured; purchase limit not read",
+   "price_greyed": false,
+   "image": null
+  },
+  {
+   "id": "sp-summon-1",
+   "tab": "5th Anniversary Special Price",
+   "name": "Summon Ticket Selection Box I",
+   "price_usd": 29.99,
+   "limit_type": "Character Limited",
+   "limit_max": 4,
+   "purchased": 0,
+   "sold_out": false,
+   "one_plus_one": false,
+   "one_plus_one_inferred": false,
+   "badge": null,
+   "time_left": "3 w 2 d (ends ~Dec 30-31, 2026)",
+   "level_req": null,
+   "contents": null,
+   "contents_known": false,
+   "img": null,
+   "source": "chat attachments (20 shots), not retained on box",
+   "note": "Read from chat screenshots on Dec 7, 2026; 1+1 inferred from doubled Gold; no box art captured; contents not captured",
+   "price_greyed": false,
+   "image": null
+  },
+  {
+   "id": "sp-summon-2",
+   "tab": "5th Anniversary Special Price",
+   "name": "Summon Ticket Selection Box II",
+   "price_usd": 49.99,
+   "limit_type": "Character Limited",
+   "limit_max": 4,
+   "purchased": 0,
+   "sold_out": false,
+   "one_plus_one": true,
+   "one_plus_one_inferred": true,
+   "badge": null,
+   "time_left": "3 w 2 d (ends ~Dec 30-31, 2026)",
+   "level_req": null,
+   "contents": [
+    {
+     "item": "Gold",
+     "qty": 2040
+    },
+    {
+     "item": "Gold",
+     "qty": 2040
+    },
+    {
+     "item": "Summon Ticket Selection Box",
+     "qty": 500
+    },
+    {
+     "item": "5th Anniversary Thank-You Rice Cake Pastry",
+     "qty": 2
+    }
+   ],
+   "contents_known": true,
+   "img": null,
+   "source": "chat attachments (20 shots), not retained on box",
+   "note": "Read from chat screenshots on Dec 7, 2026; 1+1 inferred from doubled Gold; no box art captured",
+   "price_greyed": false,
+   "image": null
+  },
+  {
+   "id": "sp-summon-3",
+   "tab": "5th Anniversary Special Price",
+   "name": "Summon Ticket Selection Box III",
+   "price_usd": 99.99,
+   "limit_type": "Character Limited",
+   "limit_max": 4,
+   "purchased": 4,
+   "sold_out": true,
+   "one_plus_one": true,
+   "one_plus_one_inferred": true,
+   "badge": null,
+   "time_left": "3 w 2 d (ends ~Dec 30-31, 2026)",
+   "level_req": null,
+   "contents": [
+    {
+     "item": "Gold",
+     "qty": 4100
+    },
+    {
+     "item": "Gold",
+     "qty": 4100
+    },
+    {
+     "item": "Summon Ticket Selection Box",
+     "qty": 1000
+    },
+    {
+     "item": "5th Anniversary Thank-You Rice Cake Pastry",
+     "qty": 3
+    }
+   ],
+   "contents_known": true,
+   "img": null,
+   "source": "chat attachments (20 shots), not retained on box",
+   "note": "Read from chat screenshots on Dec 7, 2026; 1+1 inferred from doubled Gold; no box art captured",
+   "price_greyed": false,
+   "image": null
+  },
+  {
+   "id": "sp-skill-tome",
+   "tab": "5th Anniversary Special Price",
+   "name": "Skill Tome",
+   "price_usd": 49.99,
+   "limit_type": "Character Limited",
+   "limit_max": 4,
+   "purchased": 4,
+   "sold_out": true,
+   "one_plus_one": false,
+   "one_plus_one_inferred": false,
+   "badge": null,
+   "time_left": "3 w 2 d (ends ~Dec 30-31, 2026)",
+   "level_req": null,
+   "contents": [
+    {
+     "item": "Skill Tome Summon Ticket",
+     "qty": 500
+    },
+    {
+     "item": "[R] Skill Tome Selection Box",
+     "qty": 30
+    },
+    {
+     "item": "[E] Skill Tome Summon Box",
+     "qty": 1
+    },
+    {
+     "item": "5th Anniversary Thank-You Rice Cake Pastry",
+     "qty": 2
+    }
+   ],
+   "contents_known": true,
+   "img": null,
+   "source": "chat attachments (20 shots), not retained on box",
+   "note": "Read from chat screenshots on Dec 7, 2026; 1+1 inferred from doubled Gold; no box art captured",
+   "price_greyed": false,
+   "image": null
+  },
+  {
+   "id": "sp-treasure-shard",
+   "tab": "5th Anniversary Special Price",
+   "name": "Treasure Shard",
+   "price_usd": 49.99,
+   "limit_type": "Character Limited",
+   "limit_max": 4,
+   "purchased": 4,
+   "sold_out": true,
+   "one_plus_one": true,
+   "one_plus_one_inferred": true,
+   "badge": null,
+   "time_left": "3 w 2 d (ends ~Dec 30-31, 2026)",
+   "level_req": null,
+   "contents": [
+    {
+     "item": "Gold",
+     "qty": 2040
+    },
+    {
+     "item": "Gold",
+     "qty": 2040
+    },
+    {
+     "item": "Legendary Treasure Shard",
+     "qty": 350
+    },
+    {
+     "item": "5th Anniversary Thank-You Rice Cake Pastry",
+     "qty": 2
+    }
+   ],
+   "contents_known": true,
+   "img": null,
+   "source": "chat attachments (20 shots), not retained on box",
+   "note": "Read from chat screenshots on Dec 7, 2026; 1+1 inferred from doubled Gold; no box art captured",
+   "price_greyed": false,
+   "image": null
+  },
+  {
+   "id": "sp-spectrumite",
+   "tab": "5th Anniversary Special Price",
+   "name": "[L] Spectrumite",
+   "price_usd": 29.99,
+   "limit_type": "Character Limited",
+   "limit_max": 4,
+   "purchased": 4,
+   "sold_out": true,
+   "one_plus_one": false,
+   "one_plus_one_inferred": false,
+   "badge": null,
+   "time_left": "3 w 2 d (ends ~Dec 30-31, 2026)",
+   "level_req": null,
+   "contents": [
+    {
+     "item": "Magic Stone Summon Ticket",
+     "qty": 100
+    },
+    {
+     "item": "[L] Spectrumite",
+     "qty": 1
+    },
+    {
+     "item": "5th Anniversary Thank-You Rice Cake Pastry",
+     "qty": 1
+    }
+   ],
+   "contents_known": true,
+   "img": null,
+   "source": "chat attachments (20 shots), not retained on box",
+   "note": "Read from chat screenshots on Dec 7, 2026; 1+1 inferred from doubled Gold; no box art captured",
+   "price_greyed": false,
+   "image": null
+  },
+  {
+   "id": "sp-divine-blessing",
+   "tab": "5th Anniversary Special Price",
+   "name": "Divine Dragon's Blessing",
+   "price_usd": 49.99,
+   "limit_type": "Character Limited",
+   "limit_max": 1,
+   "purchased": 1,
+   "sold_out": true,
+   "one_plus_one": true,
+   "one_plus_one_inferred": true,
+   "badge": null,
+   "time_left": "3 w 2 d (ends ~Dec 30-31, 2026)",
+   "level_req": null,
+   "contents": [
+    {
+     "item": "Gold",
+     "qty": 2040
+    },
+    {
+     "item": "Gold",
+     "qty": 2040
+    },
+    {
+     "item": "Divine Dragon's Blessing",
+     "qty": 1
+    },
+    {
+     "item": "5th Anniversary Thank-You Rice Cake Pastry",
+     "qty": 2
+    }
+   ],
+   "contents_known": true,
+   "img": null,
+   "source": "chat attachments (20 shots), not retained on box",
+   "note": "Read from chat screenshots on Dec 7, 2026; 1+1 inferred from doubled Gold; no box art captured",
+   "price_greyed": false,
+   "image": null
+  },
+  {
+   "id": "sp-divine-chart",
+   "tab": "5th Anniversary Special Price",
+   "name": "Divine Chart",
+   "price_usd": 29.99,
+   "limit_type": "Character Limited",
+   "limit_max": 4,
+   "purchased": 4,
+   "sold_out": true,
+   "one_plus_one": false,
+   "one_plus_one_inferred": false,
+   "badge": null,
+   "time_left": "3 w 2 d (ends ~Dec 30-31, 2026)",
+   "level_req": null,
+   "contents": null,
+   "contents_known": false,
+   "img": null,
+   "source": "chat attachments (20 shots), not retained on box",
+   "note": "Read from chat screenshots on Dec 7, 2026; 1+1 inferred from doubled Gold; no box art captured; contents not captured",
+   "price_greyed": false,
+   "image": null
+  },
+  {
+   "id": "sp-magic-stone",
+   "tab": "5th Anniversary Special Price",
+   "name": "Magic Stone Selection Box",
+   "price_usd": 49.99,
+   "limit_type": "Character Limited",
+   "limit_max": 4,
+   "purchased": 4,
+   "sold_out": true,
+   "one_plus_one": false,
+   "one_plus_one_inferred": false,
+   "badge": null,
+   "time_left": "3 w 2 d (ends ~Dec 30-31, 2026)",
+   "level_req": null,
+   "contents": null,
+   "contents_known": false,
+   "img": null,
+   "source": "chat attachments (20 shots), not retained on box",
+   "note": "Read from chat screenshots on Dec 7, 2026; 1+1 inferred from doubled Gold; no box art captured; contents not captured",
+   "price_greyed": false,
+   "image": null
+  },
+  {
+   "id": "sp-mystical-piece",
+   "tab": "5th Anniversary Special Price",
+   "name": "[L] Mystical Piece",
+   "price_usd": 29.99,
+   "limit_type": "Character Limited",
+   "limit_max": null,
+   "purchased": null,
+   "sold_out": true,
+   "one_plus_one": false,
+   "one_plus_one_inferred": false,
+   "badge": null,
+   "time_left": "3 w 2 d (ends ~Dec 30-31, 2026)",
+   "level_req": null,
+   "contents": null,
+   "contents_known": false,
+   "img": null,
+   "source": "chat attachments (20 shots), not retained on box",
+   "note": "sold out",
+   "price_greyed": false,
+   "image": null
+  },
+  {
+   "id": "mo-portal",
+   "tab": "Monthly Package",
+   "name": "[Monthly] ... Portal Ticket Selection Box (name partly cut off)",
+   "price_usd": 49.99,
+   "limit_type": "Character Monthly",
+   "limit_max": 20,
+   "purchased": 0,
+   "sold_out": false,
+   "one_plus_one": false,
+   "one_plus_one_inferred": false,
+   "badge": null,
+   "time_left": "Monthly refresh Thu Dec 31, 2026 8:00 AM PST",
+   "level_req": null,
+   "contents": null,
+   "contents_known": false,
+   "img": null,
+   "source": "chat attachment d534f38a...png (Monthly Package tab)",
+   "note": "tile partly off-screen",
+   "price_greyed": false,
+   "image": null
+  },
+  {
+   "id": "mo-divine-shard",
+   "tab": "Monthly Package",
+   "name": "[Monthly] Divine Dragon's Enhancement Stone Shard",
+   "price_usd": 99.99,
+   "limit_type": "Character Monthly",
+   "limit_max": 10,
+   "purchased": 0,
+   "sold_out": false,
+   "one_plus_one": false,
+   "one_plus_one_inferred": false,
+   "badge": "HOT",
+   "time_left": "Monthly refresh Thu Dec 31, 2026 8:00 AM PST",
+   "level_req": null,
+   "contents": null,
+   "contents_known": false,
+   "source": "chat attachment d534f38a...png (Monthly Package tab)",
+   "note": null,
+   "price_greyed": false,
+   "image": "images/mo-divine-shard.png"
+  },
+  {
+   "id": "mo-da-material",
+   "tab": "Monthly Package",
+   "name": "[Monthly] [E] Dragon Artifact Material Box",
+   "price_usd": 29.99,
+   "limit_type": "Character Monthly",
+   "limit_max": 8,
+   "purchased": 5,
+   "sold_out": false,
+   "one_plus_one": false,
+   "one_plus_one_inferred": false,
+   "badge": "HOT",
+   "time_left": "Monthly refresh Thu Dec 31, 2026 8:00 AM PST",
+   "level_req": null,
+   "contents": null,
+   "contents_known": false,
+   "source": "chat attachment d534f38a...png (Monthly Package tab)",
+   "note": null,
+   "price_greyed": false,
+   "image": "images/mo-da-material.png"
+  },
+  {
+   "id": "mo-divine-da-2",
+   "tab": "Monthly Package",
+   "name": "[Monthly] Divine Dragon's Dragon Artifact Enhancement Stone II",
+   "price_usd": 99.99,
+   "limit_type": "Character Monthly",
+   "limit_max": 10,
+   "purchased": 0,
+   "sold_out": false,
+   "one_plus_one": false,
+   "one_plus_one_inferred": false,
+   "badge": "HOT",
+   "time_left": "Monthly refresh Thu Dec 31, 2026 8:00 AM PST",
+   "level_req": null,
+   "contents": null,
+   "contents_known": false,
+   "source": "chat attachment d534f38a...png (Monthly Package tab)",
+   "note": null,
+   "price_greyed": false,
+   "image": "images/mo-divine-da-2.png"
+  },
+  {
+   "id": "mo-promotion-2",
+   "tab": "Monthly Package",
+   "name": "[Monthly] [L] Promotion Material II",
+   "price_usd": 99.99,
+   "limit_type": "Character Monthly",
+   "limit_max": 6,
+   "purchased": 0,
+   "sold_out": false,
+   "one_plus_one": false,
+   "one_plus_one_inferred": false,
+   "badge": null,
+   "time_left": "Monthly refresh Thu Dec 31, 2026 8:00 AM PST",
+   "level_req": null,
+   "contents": null,
+   "contents_known": false,
+   "img": null,
+   "source": "chat attachment d534f38a...png (Monthly Package tab)",
+   "note": "tile partly off-screen",
+   "price_greyed": false,
+   "image": null
+  },
+  {
+   "id": "mo-dragonsteel",
+   "tab": "Monthly Package",
+   "name": "[Monthly] [E] Dragonsteel Box",
+   "price_usd": 99.99,
+   "limit_type": "Character Monthly",
+   "limit_max": 20,
+   "purchased": 0,
+   "sold_out": false,
+   "one_plus_one": false,
+   "one_plus_one_inferred": false,
+   "badge": "HOT",
+   "time_left": "Monthly refresh Thu Dec 31, 2026 8:00 AM PST",
+   "level_req": null,
+   "contents": null,
+   "contents_known": false,
+   "source": "chat attachment d534f38a...png (Monthly Package tab)",
+   "note": null,
+   "price_greyed": false,
+   "image": "images/mo-dragonsteel.png"
+  },
+  {
+   "id": "mo-divine-da-1",
+   "tab": "Monthly Package",
+   "name": "[Monthly] Divine Dragon's Dragon Artifact Enhancement Stone I",
+   "price_usd": 49.99,
+   "limit_type": "Character Monthly",
+   "limit_max": 10,
+   "purchased": 0,
+   "sold_out": false,
+   "one_plus_one": false,
+   "one_plus_one_inferred": false,
+   "badge": "HOT",
+   "time_left": "Monthly refresh Thu Dec 31, 2026 8:00 AM PST",
+   "level_req": null,
+   "contents": null,
+   "contents_known": false,
+   "source": "chat attachment d534f38a...png (Monthly Package tab)",
+   "note": null,
+   "price_greyed": false,
+   "image": "images/mo-divine-da-1.png"
+  },
+  {
+   "id": "mo-soul-orb",
+   "tab": "Monthly Package",
+   "name": "[Monthly] Magical Soul Orb Growth Box",
+   "price_usd": 99.99,
+   "limit_type": "Character Monthly",
+   "limit_max": 10,
+   "purchased": 0,
+   "sold_out": false,
+   "one_plus_one": false,
+   "one_plus_one_inferred": false,
+   "badge": "HOT",
+   "time_left": "Monthly refresh Thu Dec 31, 2026 8:00 AM PST",
+   "level_req": null,
+   "contents": null,
+   "contents_known": false,
+   "source": "chat attachment d534f38a...png (Monthly Package tab)",
+   "note": null,
+   "price_greyed": false,
+   "image": "images/mo-soul-orb.png"
+  }
+ ]
+}
