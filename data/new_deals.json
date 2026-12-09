@@ -1,19 +1,31 @@
 {
- "updated": "2026-12-09 06:24",
+ "updated": "2026-12-09 06:56",
  "first_run": false,
  "budget_usd": 25000,
  "rule": "first seen in the last 24 hours, build score in top 20% of class, price at or under fair, at most $25000",
  "deals": [
+  {
+   "id": 2378288,
+   "name": "福花仔",
+   "cls": "Arbalist",
+   "ps": 734834,
+   "build_score": 98,
+   "usd": 6267,
+   "fair_usd": 6632,
+   "pct_under": 5.5,
+   "usd_under": 365,
+   "link": "https://nft.hofgamer.com/mir4/nft/2378288"
+  },
   {
    "id": 2378241,
    "name": "Sil ツ",
    "cls": "Warrior",
    "ps": 622048,
    "build_score": 83,
-   "usd": 1914,
-   "fair_usd": 2299,
-   "pct_under": 16.7,
-   "usd_under": 385,
+   "usd": 1920,
+   "fair_usd": 2308,
+   "pct_under": 16.8,
+   "usd_under": 387,
    "link": "https://nft.hofgamer.com/mir4/nft/2378241"
   },
   {
@@ -22,10 +34,10 @@
    "cls": "Darkist",
    "ps": 504263,
    "build_score": 10,
-   "usd": 403,
-   "fair_usd": 498,
-   "pct_under": 19.2,
-   "usd_under": 96,
+   "usd": 404,
+   "fair_usd": 502,
+   "pct_under": 19.6,
+   "usd_under": 98,
    "link": "https://nft.hofgamer.com/mir4/nft/2378272"
   }
  ]
