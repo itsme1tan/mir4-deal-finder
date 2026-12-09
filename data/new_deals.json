@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-08 12:41",
+ "updated": "2026-12-08 16:04",
  "first_run": false,
  "budget_usd": 25000,
  "rule": "first seen in the last 24 hours, build score in top 20% of class, price at or under fair, at most $25000",
- "deals": []
+ "deals": [
+  {
+   "id": 2378176,
+   "name": "҉ Akira",
+   "cls": "Lancer",
+   "ps": 687779,
+   "build_score": 89,
+   "usd": 4307,
+   "fair_usd": 4522,
+   "pct_under": 4.8,
+   "usd_under": 215,
+   "link": "https://nft.hofgamer.com/mir4/nft/2378176"
+  }
+ ]
 }
