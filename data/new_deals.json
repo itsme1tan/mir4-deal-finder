@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 11:57",
+ "updated": "2026-12-09 22:14",
  "first_run": false,
  "budget_usd": 25000,
  "rule": "first seen in the last 24 hours, build score in top 20% of class, price at or under fair, at most $25000",
@@ -10,10 +10,10 @@
    "cls": "Arbalist",
    "ps": 734834,
    "build_score": 98,
-   "usd": 6291,
-   "fair_usd": 6388,
-   "pct_under": 1.5,
-   "usd_under": 97,
+   "usd": 6255,
+   "fair_usd": 6426,
+   "pct_under": 2.7,
+   "usd_under": 171,
    "link": "https://nft.hofgamer.com/mir4/nft/2378288"
   },
   {
@@ -22,23 +22,11 @@
    "cls": "Warrior",
    "ps": 622048,
    "build_score": 83,
-   "usd": 1928,
-   "fair_usd": 2338,
-   "pct_under": 17.5,
+   "usd": 1917,
+   "fair_usd": 2327,
+   "pct_under": 17.6,
    "usd_under": 410,
    "link": "https://nft.hofgamer.com/mir4/nft/2378241"
-  },
-  {
-   "id": 2378272,
-   "name": "780SkillATK",
-   "cls": "Darkist",
-   "ps": 504263,
-   "build_score": 10,
-   "usd": 406,
-   "fair_usd": 506,
-   "pct_under": 19.8,
-   "usd_under": 100,
-   "link": "https://nft.hofgamer.com/mir4/nft/2378272"
   }
  ]
 }
