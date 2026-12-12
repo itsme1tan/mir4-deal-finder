@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 09:17",
+ "updated": "2026-12-12 10:40",
  "first_run": false,
  "budget_usd": 25000,
  "rule": "first seen in the last 24 hours, build score in top 20% of class, price at or under fair, at most $25000",
@@ -10,11 +10,23 @@
    "cls": "Taoist",
    "ps": 737502,
    "build_score": 98,
-   "usd": 6213,
-   "fair_usd": 6258,
-   "pct_under": 0.7,
-   "usd_under": 45,
+   "usd": 6200,
+   "fair_usd": 6357,
+   "pct_under": 2.5,
+   "usd_under": 157,
    "link": "https://nft.hofgamer.com/mir4/nft/2378798"
+  },
+  {
+   "id": 2378845,
+   "name": "EvaBashBoost",
+   "cls": "Warrior",
+   "ps": 677963,
+   "build_score": 92,
+   "usd": 3307,
+   "fair_usd": 3404,
+   "pct_under": 2.9,
+   "usd_under": 97,
+   "link": "https://nft.hofgamer.com/mir4/nft/2378845"
   },
   {
    "id": 2378739,
@@ -22,10 +34,10 @@
    "cls": "Warrior",
    "ps": 622048,
    "build_score": 84,
-   "usd": 1864,
-   "fair_usd": 1977,
-   "pct_under": 5.7,
-   "usd_under": 113,
+   "usd": 1860,
+   "fair_usd": 2009,
+   "pct_under": 7.4,
+   "usd_under": 149,
    "link": "https://nft.hofgamer.com/mir4/nft/2378739"
   }
  ]
