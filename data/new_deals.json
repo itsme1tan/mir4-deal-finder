@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 10:40",
+ "updated": "2026-12-12 14:05",
  "first_run": false,
  "budget_usd": 25000,
  "rule": "first seen in the last 24 hours, build score in top 20% of class, price at or under fair, at most $25000",
@@ -10,10 +10,10 @@
    "cls": "Taoist",
    "ps": 737502,
    "build_score": 98,
-   "usd": 6200,
-   "fair_usd": 6357,
-   "pct_under": 2.5,
-   "usd_under": 157,
+   "usd": 6153,
+   "fair_usd": 6214,
+   "pct_under": 1.0,
+   "usd_under": 62,
    "link": "https://nft.hofgamer.com/mir4/nft/2378798"
   },
   {
@@ -22,10 +22,10 @@
    "cls": "Warrior",
    "ps": 677963,
    "build_score": 92,
-   "usd": 3307,
-   "fair_usd": 3404,
-   "pct_under": 2.9,
-   "usd_under": 97,
+   "usd": 3281,
+   "fair_usd": 3334,
+   "pct_under": 1.6,
+   "usd_under": 52,
    "link": "https://nft.hofgamer.com/mir4/nft/2378845"
   },
   {
@@ -34,11 +34,23 @@
    "cls": "Warrior",
    "ps": 622048,
    "build_score": 84,
-   "usd": 1860,
-   "fair_usd": 2009,
-   "pct_under": 7.4,
-   "usd_under": 149,
+   "usd": 1846,
+   "fair_usd": 1967,
+   "pct_under": 6.2,
+   "usd_under": 121,
    "link": "https://nft.hofgamer.com/mir4/nft/2378739"
+  },
+  {
+   "id": 2378877,
+   "name": "7traderagtr",
+   "cls": "Lionheart",
+   "ps": 556445,
+   "build_score": 50,
+   "usd": 1025,
+   "fair_usd": 1044,
+   "pct_under": 1.8,
+   "usd_under": 18,
+   "link": "https://nft.hofgamer.com/mir4/nft/2378877"
   }
  ]
 }
