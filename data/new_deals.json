@@ -1,17 +1,29 @@
 {
- "updated": "2026-12-12 04:58",
+ "updated": "2026-12-12 07:17",
  "first_run": false,
  "budget_usd": 25000,
  "rule": "first seen in the last 24 hours, build score in top 20% of class, price at or under fair, at most $25000",
  "deals": [
+  {
+   "id": 2378798,
+   "name": "ーHälèstørmー",
+   "cls": "Taoist",
+   "ps": 737502,
+   "build_score": 98,
+   "usd": 6191,
+   "fair_usd": 6265,
+   "pct_under": 1.2,
+   "usd_under": 73,
+   "link": "https://nft.hofgamer.com/mir4/nft/2378798"
+  },
   {
    "id": 2378739,
    "name": "Sil ツ",
    "cls": "Warrior",
    "ps": 622048,
    "build_score": 84,
-   "usd": 1852,
-   "fair_usd": 1978,
+   "usd": 1857,
+   "fair_usd": 1984,
    "pct_under": 6.4,
    "usd_under": 127,
    "link": "https://nft.hofgamer.com/mir4/nft/2378739"
