@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 23:35",
+ "updated": "2026-12-12 00:05",
  "first_run": false,
  "budget_usd": 25000,
  "rule": "first seen in the last 24 hours, build score in top 20% of class, price at or under fair, at most $25000",
@@ -11,7 +11,7 @@
    "ps": 622048,
    "build_score": 84,
    "usd": 1850,
-   "fair_usd": 1976,
+   "fair_usd": 1977,
    "pct_under": 6.4,
    "usd_under": 127,
    "link": "https://nft.hofgamer.com/mir4/nft/2378739"
