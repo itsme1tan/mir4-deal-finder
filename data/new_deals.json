@@ -1,20 +1,44 @@
 {
- "updated": "2026-12-12 17:43",
+ "updated": "2026-12-12 22:41",
  "first_run": false,
  "budget_usd": 25000,
  "rule": "first seen in the last 24 hours, build score in top 20% of class, price at or under fair, at most $25000",
  "deals": [
   {
-   "id": 2378739,
+   "id": 2378798,
+   "name": "ーHälèstørmー",
+   "cls": "Taoist",
+   "ps": 737502,
+   "build_score": 98,
+   "usd": 6196,
+   "fair_usd": 6206,
+   "pct_under": 0.2,
+   "usd_under": 10,
+   "link": "https://nft.hofgamer.com/mir4/nft/2378798"
+  },
+  {
+   "id": 2378845,
+   "name": "EvaBashBoost",
+   "cls": "Warrior",
+   "ps": 677963,
+   "build_score": 92,
+   "usd": 3305,
+   "fair_usd": 3338,
+   "pct_under": 1.0,
+   "usd_under": 33,
+   "link": "https://nft.hofgamer.com/mir4/nft/2378845"
+  },
+  {
+   "id": 2378911,
    "name": "Sil ツ",
    "cls": "Warrior",
    "ps": 622048,
    "build_score": 84,
-   "usd": 1852,
-   "fair_usd": 1931,
-   "pct_under": 4.1,
-   "usd_under": 80,
-   "link": "https://nft.hofgamer.com/mir4/nft/2378739"
+   "usd": 1756,
+   "fair_usd": 1968,
+   "pct_under": 10.8,
+   "usd_under": 212,
+   "link": "https://nft.hofgamer.com/mir4/nft/2378911"
   },
   {
    "id": 2378889,
@@ -22,10 +46,10 @@
    "cls": "Lionheart",
    "ps": 556445,
    "build_score": 50,
-   "usd": 874,
-   "fair_usd": 1026,
-   "pct_under": 14.7,
-   "usd_under": 151,
+   "usd": 1033,
+   "fair_usd": 1045,
+   "pct_under": 1.2,
+   "usd_under": 13,
    "link": "https://nft.hofgamer.com/mir4/nft/2378889"
   }
  ]
