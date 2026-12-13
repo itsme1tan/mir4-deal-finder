@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 04:02",
+ "updated": "2026-12-13 06:07",
  "first_run": false,
  "budget_usd": 25000,
  "rule": "first seen in the last 24 hours, build score in top 20% of class, price at or under fair, at most $25000",
@@ -10,8 +10,8 @@
    "cls": "Taoist",
    "ps": 737502,
    "build_score": 98,
-   "usd": 6129,
-   "fair_usd": 6215,
+   "usd": 6108,
+   "fair_usd": 6194,
    "pct_under": 1.4,
    "usd_under": 86,
    "link": "https://nft.hofgamer.com/mir4/nft/2378798"
@@ -22,10 +22,10 @@
    "cls": "Warrior",
    "ps": 677963,
    "build_score": 92,
-   "usd": 3269,
-   "fair_usd": 3345,
+   "usd": 3258,
+   "fair_usd": 3334,
    "pct_under": 2.3,
-   "usd_under": 77,
+   "usd_under": 76,
    "link": "https://nft.hofgamer.com/mir4/nft/2378845"
   },
   {
@@ -34,8 +34,8 @@
    "cls": "Warrior",
    "ps": 622048,
    "build_score": 84,
-   "usd": 1736,
-   "fair_usd": 1972,
+   "usd": 1731,
+   "fair_usd": 1965,
    "pct_under": 11.9,
    "usd_under": 235,
    "link": "https://nft.hofgamer.com/mir4/nft/2378911"
