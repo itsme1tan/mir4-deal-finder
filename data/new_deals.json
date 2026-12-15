@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-14 17:08",
+ "updated": "2026-12-15 07:16",
  "first_run": false,
  "budget_usd": 25000,
  "rule": "first seen in the last 24 hours, build score in top 20% of class, price at or under fair, at most $25000",
- "deals": []
+ "deals": [
+  {
+   "id": 2379249,
+   "name": "EvaBashBoost",
+   "cls": "Warrior",
+   "ps": 677963,
+   "build_score": 92,
+   "usd": 3099,
+   "fair_usd": 3242,
+   "pct_under": 4.4,
+   "usd_under": 142,
+   "link": "https://nft.hofgamer.com/mir4/nft/2379249"
+  }
+ ]
 }
