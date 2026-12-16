@@ -1,19 +1,31 @@
 {
- "updated": "2026-12-16 07:47",
+ "updated": "2026-12-16 09:50",
  "first_run": false,
  "budget_usd": 25000,
  "rule": "first seen in the last 24 hours, build score in top 20% of class, price at or under fair, at most $25000",
  "deals": [
+  {
+   "id": 2379528,
+   "name": "EvaBashBoost",
+   "cls": "Warrior",
+   "ps": 677963,
+   "build_score": 93,
+   "usd": 3050,
+   "fair_usd": 3259,
+   "pct_under": 6.4,
+   "usd_under": 209,
+   "link": "https://nft.hofgamer.com/mir4/nft/2379528"
+  },
   {
    "id": 2379431,
    "name": "亗VX亗",
    "cls": "Darkist",
    "ps": 510490,
    "build_score": 9,
-   "usd": 418,
-   "fair_usd": 515,
-   "pct_under": 18.9,
-   "usd_under": 98,
+   "usd": 421,
+   "fair_usd": 516,
+   "pct_under": 18.6,
+   "usd_under": 96,
    "link": "https://nft.hofgamer.com/mir4/nft/2379431"
   }
  ]
