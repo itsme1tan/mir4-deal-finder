@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 23:13",
+ "updated": "2026-12-16 23:27",
  "first_run": false,
  "budget_usd": 25000,
  "rule": "first seen in the last 24 hours, build score in top 20% of class, price at or under fair, at most $25000",
@@ -10,8 +10,8 @@
    "cls": "Warrior",
    "ps": 677963,
    "build_score": 93,
-   "usd": 3166,
-   "fair_usd": 3363,
+   "usd": 3165,
+   "fair_usd": 3361,
    "pct_under": 5.8,
    "usd_under": 196,
    "link": "https://nft.hofgamer.com/mir4/nft/2379528"
@@ -22,8 +22,8 @@
    "cls": "Arbalist",
    "ps": 614775,
    "build_score": 85,
-   "usd": 2020,
-   "fair_usd": 2188,
+   "usd": 2019,
+   "fair_usd": 2187,
    "pct_under": 7.7,
    "usd_under": 168,
    "link": "https://nft.hofgamer.com/mir4/nft/2379628"
