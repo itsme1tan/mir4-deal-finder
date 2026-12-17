@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 12:06",
+ "updated": "2026-12-17 13:40",
  "first_run": false,
  "budget_usd": 25000,
  "rule": "first seen in the last 24 hours, build score in top 20% of class, price at or under fair, at most $25000",
@@ -10,10 +10,10 @@
    "cls": "Warrior",
    "ps": 677963,
    "build_score": 93,
-   "usd": 3576,
-   "fair_usd": 3919,
-   "pct_under": 8.7,
-   "usd_under": 343,
+   "usd": 3654,
+   "fair_usd": 3985,
+   "pct_under": 8.3,
+   "usd_under": 331,
    "link": "https://nft.hofgamer.com/mir4/nft/2379746"
   },
   {
@@ -22,10 +22,10 @@
    "cls": "Lancer",
    "ps": 698570,
    "build_score": 85,
-   "usd": 5006,
-   "fair_usd": 5765,
-   "pct_under": 13.2,
-   "usd_under": 758,
+   "usd": 5116,
+   "fair_usd": 5863,
+   "pct_under": 12.7,
+   "usd_under": 747,
    "link": "https://nft.hofgamer.com/mir4/nft/2379748"
   },
   {
@@ -34,10 +34,10 @@
    "cls": "Arbalist",
    "ps": 614775,
    "build_score": 84,
-   "usd": 2321,
-   "fair_usd": 2557,
-   "pct_under": 9.2,
-   "usd_under": 236,
+   "usd": 2372,
+   "fair_usd": 2602,
+   "pct_under": 8.8,
+   "usd_under": 230,
    "link": "https://nft.hofgamer.com/mir4/nft/2379628"
   }
  ]
