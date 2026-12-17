@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-17 07:15",
+ "updated": "2026-12-17 11:10",
  "first_run": false,
  "budget_usd": 25000,
  "rule": "first seen in the last 24 hours, build score in top 20% of class, price at or under fair, at most $25000",
  "deals": [
   {
-   "id": 2379528,
+   "id": 2379746,
    "name": "EvaBashBoost",
    "cls": "Warrior",
    "ps": 677963,
-   "build_score": 92,
-   "usd": 3356,
-   "fair_usd": 3564,
-   "pct_under": 5.8,
-   "usd_under": 208,
-   "link": "https://nft.hofgamer.com/mir4/nft/2379528"
+   "build_score": 93,
+   "usd": 3576,
+   "fair_usd": 3910,
+   "pct_under": 8.5,
+   "usd_under": 334,
+   "link": "https://nft.hofgamer.com/mir4/nft/2379746"
   },
   {
    "id": 2379628,
@@ -22,35 +22,23 @@
    "cls": "Arbalist",
    "ps": 614775,
    "build_score": 85,
-   "usd": 2141,
-   "fair_usd": 2320,
-   "pct_under": 7.7,
-   "usd_under": 178,
+   "usd": 2321,
+   "fair_usd": 2547,
+   "pct_under": 8.8,
+   "usd_under": 225,
    "link": "https://nft.hofgamer.com/mir4/nft/2379628"
   },
   {
-   "id": 2379638,
+   "id": 2379748,
    "name": "DC jhose9967",
    "cls": "Lancer",
    "ps": 698570,
-   "build_score": 84,
-   "usd": 5081,
-   "fair_usd": 5229,
-   "pct_under": 2.8,
-   "usd_under": 148,
-   "link": "https://nft.hofgamer.com/mir4/nft/2379638"
-  },
-  {
-   "id": 2379688,
-   "name": "亗VX亗",
-   "cls": "Darkist",
-   "ps": 510490,
-   "build_score": 9,
-   "usd": 440,
-   "fair_usd": 562,
-   "pct_under": 21.7,
-   "usd_under": 122,
-   "link": "https://nft.hofgamer.com/mir4/nft/2379688"
+   "build_score": 85,
+   "usd": 5007,
+   "fair_usd": 5750,
+   "pct_under": 12.9,
+   "usd_under": 744,
+   "link": "https://nft.hofgamer.com/mir4/nft/2379748"
   }
  ]
 }
