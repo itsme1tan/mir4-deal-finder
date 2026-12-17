@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 13:25",
+ "updated": "2026-12-16 16:40",
  "first_run": false,
  "budget_usd": 25000,
  "rule": "first seen in the last 24 hours, build score in top 20% of class, price at or under fair, at most $25000",
@@ -10,10 +10,10 @@
    "cls": "Warrior",
    "ps": 677963,
    "build_score": 93,
-   "usd": 3086,
-   "fair_usd": 3286,
+   "usd": 3152,
+   "fair_usd": 3356,
    "pct_under": 6.1,
-   "usd_under": 200,
+   "usd_under": 204,
    "link": "https://nft.hofgamer.com/mir4/nft/2379528"
   },
   {
@@ -22,10 +22,10 @@
    "cls": "Darkist",
    "ps": 510490,
    "build_score": 9,
-   "usd": 426,
-   "fair_usd": 519,
+   "usd": 435,
+   "fair_usd": 530,
    "pct_under": 17.9,
-   "usd_under": 93,
+   "usd_under": 95,
    "link": "https://nft.hofgamer.com/mir4/nft/2379431"
   }
  ]
