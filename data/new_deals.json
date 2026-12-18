@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 03:53",
+ "updated": "2026-12-18 04:39",
  "first_run": false,
  "budget_usd": 25000,
  "rule": "first seen in the last 24 hours, build score in top 20% of class, price at or under fair, at most $25000",
@@ -10,10 +10,10 @@
    "cls": "Warrior",
    "ps": 677963,
    "build_score": 93,
-   "usd": 3713,
-   "fair_usd": 4240,
+   "usd": 3534,
+   "fair_usd": 4036,
    "pct_under": 12.4,
-   "usd_under": 527,
+   "usd_under": 502,
    "link": "https://nft.hofgamer.com/mir4/nft/2379868"
   },
   {
@@ -22,10 +22,10 @@
    "cls": "Sorcerer",
    "ps": 705366,
    "build_score": 92,
-   "usd": 4584,
-   "fair_usd": 5607,
+   "usd": 4363,
+   "fair_usd": 5337,
    "pct_under": 18.2,
-   "usd_under": 1023,
+   "usd_under": 974,
    "link": "https://nft.hofgamer.com/mir4/nft/2379833"
   },
   {
@@ -33,11 +33,11 @@
    "name": "丶 ҉ Seidy丶 ҉",
    "cls": "Arbalist",
    "ps": 614775,
-   "build_score": 85,
-   "usd": 2104,
-   "fair_usd": 2779,
+   "build_score": 86,
+   "usd": 2003,
+   "fair_usd": 2645,
    "pct_under": 24.3,
-   "usd_under": 675,
+   "usd_under": 642,
    "link": "https://nft.hofgamer.com/mir4/nft/2379905"
   },
   {
@@ -46,10 +46,10 @@
    "cls": "Lancer",
    "ps": 698570,
    "build_score": 85,
-   "usd": 4826,
-   "fair_usd": 6238,
+   "usd": 4595,
+   "fair_usd": 5938,
    "pct_under": 22.6,
-   "usd_under": 1411,
+   "usd_under": 1343,
    "link": "https://nft.hofgamer.com/mir4/nft/2379902"
   }
  ]
