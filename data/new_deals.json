@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-18 18:30",
+ "updated": "2026-12-18 21:27",
  "first_run": false,
  "budget_usd": 25000,
  "rule": "first seen in the last 24 hours, build score in top 20% of class, price at or under fair, at most $25000",
  "deals": [
   {
-   "id": 2380046,
+   "id": 2380183,
    "name": "EvaBashBoost",
    "cls": "Warrior",
    "ps": 677963,
    "build_score": 93,
-   "usd": 3765,
-   "fair_usd": 4359,
-   "pct_under": 13.6,
-   "usd_under": 594,
-   "link": "https://nft.hofgamer.com/mir4/nft/2380046"
+   "usd": 3689,
+   "fair_usd": 4714,
+   "pct_under": 21.7,
+   "usd_under": 1025,
+   "link": "https://nft.hofgamer.com/mir4/nft/2380183"
   },
   {
    "id": 2379905,
@@ -22,10 +22,10 @@
    "cls": "Arbalist",
    "ps": 614775,
    "build_score": 85,
-   "usd": 2189,
-   "fair_usd": 2848,
-   "pct_under": 23.1,
-   "usd_under": 659,
+   "usd": 2352,
+   "fair_usd": 3082,
+   "pct_under": 23.7,
+   "usd_under": 730,
    "link": "https://nft.hofgamer.com/mir4/nft/2379905"
   },
   {
@@ -34,23 +34,23 @@
    "cls": "Lancer",
    "ps": 698570,
    "build_score": 84,
-   "usd": 5022,
-   "fair_usd": 6459,
-   "pct_under": 22.2,
-   "usd_under": 1437,
+   "usd": 5396,
+   "fair_usd": 6994,
+   "pct_under": 22.9,
+   "usd_under": 1598,
    "link": "https://nft.hofgamer.com/mir4/nft/2379902"
   },
   {
-   "id": 2380152,
+   "id": 2380186,
    "name": "85sklr65Ceva",
    "cls": "Warrior",
    "ps": 554816,
    "build_score": 80,
-   "usd": 1030,
-   "fair_usd": 1172,
-   "pct_under": 12.1,
-   "usd_under": 142,
-   "link": "https://nft.hofgamer.com/mir4/nft/2380152"
+   "usd": 1076,
+   "fair_usd": 1270,
+   "pct_under": 15.2,
+   "usd_under": 194,
+   "link": "https://nft.hofgamer.com/mir4/nft/2380186"
   }
  ]
 }
