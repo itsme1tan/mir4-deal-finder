@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-19 08:04",
+ "updated": "2026-12-19 09:09",
  "first_run": false,
  "budget_usd": 25000,
  "rule": "first seen in the last 24 hours, build score in top 20% of class, price at or under fair, at most $25000",
  "deals": [
   {
-   "id": 2380312,
+   "id": 2380344,
    "name": "EvaBashBoost",
    "cls": "Warrior",
    "ps": 677963,
    "build_score": 93,
-   "usd": 3599,
-   "fair_usd": 5017,
-   "pct_under": 28.3,
-   "usd_under": 1418,
-   "link": "https://nft.hofgamer.com/mir4/nft/2380312"
+   "usd": 3160,
+   "fair_usd": 4970,
+   "pct_under": 36.4,
+   "usd_under": 1810,
+   "link": "https://nft.hofgamer.com/mir4/nft/2380344"
   },
   {
    "id": 2380276,
@@ -22,10 +22,10 @@
    "cls": "Arbalist",
    "ps": 614775,
    "build_score": 85,
-   "usd": 2388,
-   "fair_usd": 3279,
+   "usd": 2366,
+   "fair_usd": 3249,
    "pct_under": 27.2,
-   "usd_under": 891,
+   "usd_under": 883,
    "link": "https://nft.hofgamer.com/mir4/nft/2380276"
   },
   {
@@ -34,10 +34,10 @@
    "cls": "Arbalist",
    "ps": 635153,
    "build_score": 85,
-   "usd": 3763,
-   "fair_usd": 4027,
+   "usd": 3727,
+   "fair_usd": 3989,
    "pct_under": 6.6,
-   "usd_under": 264,
+   "usd_under": 262,
    "link": "https://nft.hofgamer.com/mir4/nft/2380212"
   },
   {
@@ -46,23 +46,35 @@
    "cls": "Arbalist",
    "ps": 630128,
    "build_score": 84,
-   "usd": 3026,
-   "fair_usd": 3687,
+   "usd": 2998,
+   "fair_usd": 3653,
    "pct_under": 17.9,
-   "usd_under": 661,
+   "usd_under": 655,
    "link": "https://nft.hofgamer.com/mir4/nft/2380211"
   },
   {
-   "id": 2380321,
+   "id": 2380330,
    "name": "85sklr65Ceva",
    "cls": "Warrior",
    "ps": 554816,
-   "build_score": 80,
-   "usd": 1096,
-   "fair_usd": 1351,
-   "pct_under": 18.9,
-   "usd_under": 255,
-   "link": "https://nft.hofgamer.com/mir4/nft/2380321"
+   "build_score": 81,
+   "usd": 1053,
+   "fair_usd": 1338,
+   "pct_under": 21.3,
+   "usd_under": 285,
+   "link": "https://nft.hofgamer.com/mir4/nft/2380330"
+  },
+  {
+   "id": 2380351,
+   "name": "҉ Wadzitto ҉",
+   "cls": "Warrior",
+   "ps": 580291,
+   "build_score": 73,
+   "usd": 1240,
+   "fair_usd": 1488,
+   "pct_under": 16.7,
+   "usd_under": 248,
+   "link": "https://nft.hofgamer.com/mir4/nft/2380351"
   }
  ]
 }
