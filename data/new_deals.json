@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 21:27",
+ "updated": "2026-12-19 01:15",
  "first_run": false,
  "budget_usd": 25000,
  "rule": "first seen in the last 24 hours, build score in top 20% of class, price at or under fair, at most $25000",
@@ -10,47 +10,47 @@
    "cls": "Warrior",
    "ps": 677963,
    "build_score": 93,
-   "usd": 3689,
-   "fair_usd": 4714,
+   "usd": 3511,
+   "fair_usd": 4486,
    "pct_under": 21.7,
-   "usd_under": 1025,
+   "usd_under": 975,
    "link": "https://nft.hofgamer.com/mir4/nft/2380183"
   },
   {
-   "id": 2379905,
-   "name": "丶 ҉ Seidy丶 ҉",
+   "id": 2380212,
+   "name": "I'm Free ヅ",
    "cls": "Arbalist",
-   "ps": 614775,
+   "ps": 635153,
    "build_score": 85,
-   "usd": 2352,
-   "fair_usd": 3082,
-   "pct_under": 23.7,
-   "usd_under": 730,
-   "link": "https://nft.hofgamer.com/mir4/nft/2379905"
+   "usd": 3365,
+   "fair_usd": 3601,
+   "pct_under": 6.6,
+   "usd_under": 236,
+   "link": "https://nft.hofgamer.com/mir4/nft/2380212"
   },
   {
-   "id": 2379902,
-   "name": "DC jhose9967",
-   "cls": "Lancer",
-   "ps": 698570,
+   "id": 2380211,
+   "name": "1KSkil7KCrit",
+   "cls": "Arbalist",
+   "ps": 630128,
    "build_score": 84,
-   "usd": 5396,
-   "fair_usd": 6994,
-   "pct_under": 22.9,
-   "usd_under": 1598,
-   "link": "https://nft.hofgamer.com/mir4/nft/2379902"
+   "usd": 2706,
+   "fair_usd": 3297,
+   "pct_under": 17.9,
+   "usd_under": 591,
+   "link": "https://nft.hofgamer.com/mir4/nft/2380211"
   },
   {
-   "id": 2380186,
+   "id": 2380218,
    "name": "85sklr65Ceva",
    "cls": "Warrior",
    "ps": 554816,
    "build_score": 80,
-   "usd": 1076,
-   "fair_usd": 1270,
+   "usd": 1024,
+   "fair_usd": 1208,
    "pct_under": 15.2,
-   "usd_under": 194,
-   "link": "https://nft.hofgamer.com/mir4/nft/2380186"
+   "usd_under": 184,
+   "link": "https://nft.hofgamer.com/mir4/nft/2380218"
   }
  ]
 }
