@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 00:24",
+ "updated": "2026-12-20 01:11",
  "first_run": false,
  "budget_usd": 25000,
  "rule": "first seen in the last 24 hours, build score in top 20% of class, price at or under fair, at most $25000",
@@ -10,10 +10,10 @@
    "cls": "Arbalist",
    "ps": 725443,
    "build_score": 98,
-   "usd": 7456,
-   "fair_usd": 9344,
-   "pct_under": 20.2,
-   "usd_under": 1888,
+   "usd": 7582,
+   "fair_usd": 9544,
+   "pct_under": 20.6,
+   "usd_under": 1962,
    "link": "https://nft.hofgamer.com/mir4/nft/2380549"
   },
   {
@@ -22,10 +22,10 @@
    "cls": "Arbalist",
    "ps": 614775,
    "build_score": 84,
-   "usd": 2366,
-   "fair_usd": 3184,
-   "pct_under": 25.7,
-   "usd_under": 818,
+   "usd": 2407,
+   "fair_usd": 3246,
+   "pct_under": 25.9,
+   "usd_under": 840,
    "link": "https://nft.hofgamer.com/mir4/nft/2380276"
   },
   {
@@ -34,10 +34,10 @@
    "cls": "Arbalist",
    "ps": 635153,
    "build_score": 84,
-   "usd": 3728,
-   "fair_usd": 3908,
-   "pct_under": 4.6,
-   "usd_under": 180,
+   "usd": 3791,
+   "fair_usd": 3988,
+   "pct_under": 4.9,
+   "usd_under": 196,
    "link": "https://nft.hofgamer.com/mir4/nft/2380212"
   },
   {
@@ -46,10 +46,10 @@
    "cls": "Arbalist",
    "ps": 630128,
    "build_score": 83,
-   "usd": 2999,
-   "fair_usd": 3582,
-   "pct_under": 16.3,
-   "usd_under": 583,
+   "usd": 3049,
+   "fair_usd": 3658,
+   "pct_under": 16.6,
+   "usd_under": 608,
    "link": "https://nft.hofgamer.com/mir4/nft/2380211"
   },
   {
@@ -58,10 +58,10 @@
    "cls": "Warrior",
    "ps": 554816,
    "build_score": 82,
-   "usd": 973,
-   "fair_usd": 1306,
-   "pct_under": 25.5,
-   "usd_under": 333,
+   "usd": 989,
+   "fair_usd": 1329,
+   "pct_under": 25.6,
+   "usd_under": 340,
    "link": "https://nft.hofgamer.com/mir4/nft/2380546"
   },
   {
@@ -70,10 +70,10 @@
    "cls": "Warrior",
    "ps": 580291,
    "build_score": 75,
-   "usd": 1240,
-   "fair_usd": 1453,
-   "pct_under": 14.6,
-   "usd_under": 213,
+   "usd": 1261,
+   "fair_usd": 1485,
+   "pct_under": 15.1,
+   "usd_under": 224,
    "link": "https://nft.hofgamer.com/mir4/nft/2380351"
   }
  ]
