@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 11:56",
+ "updated": "2026-12-20 12:26",
  "first_run": false,
  "budget_usd": 25000,
  "rule": "first seen in the last 24 hours, build score in top 20% of class, price at or under fair, at most $25000",
@@ -10,8 +10,8 @@
    "cls": "Arbalist",
    "ps": 725443,
    "build_score": 98,
-   "usd": 7509,
-   "fair_usd": 9886,
+   "usd": 7507,
+   "fair_usd": 9884,
    "pct_under": 24.0,
    "usd_under": 2377,
    "link": "https://nft.hofgamer.com/mir4/nft/2380637"
@@ -23,9 +23,9 @@
    "ps": 666901,
    "build_score": 93,
    "usd": 4889,
-   "fair_usd": 5773,
+   "fair_usd": 5772,
    "pct_under": 15.3,
-   "usd_under": 884,
+   "usd_under": 883,
    "link": "https://nft.hofgamer.com/mir4/nft/2380788"
   },
   {
@@ -34,8 +34,8 @@
    "cls": "Warrior",
    "ps": 680028,
    "build_score": 89,
-   "usd": 2707,
-   "fair_usd": 4426,
+   "usd": 2706,
+   "fair_usd": 4425,
    "pct_under": 38.8,
    "usd_under": 1719,
    "link": "https://nft.hofgamer.com/mir4/nft/2380790"
@@ -46,8 +46,8 @@
    "cls": "Arbalist",
    "ps": 643671,
    "build_score": 86,
-   "usd": 3475,
-   "fair_usd": 4077,
+   "usd": 3474,
+   "fair_usd": 4076,
    "pct_under": 14.8,
    "usd_under": 602,
    "link": "https://nft.hofgamer.com/mir4/nft/2380834"
@@ -83,22 +83,22 @@
    "ps": 630128,
    "build_score": 83,
    "usd": 2794,
-   "fair_usd": 3749,
+   "fair_usd": 3748,
    "pct_under": 25.5,
    "usd_under": 955,
    "link": "https://nft.hofgamer.com/mir4/nft/2380766"
   },
   {
-   "id": 2380764,
+   "id": 2380845,
    "name": "85sklr65Ceva",
    "cls": "Warrior",
    "ps": 554816,
    "build_score": 81,
-   "usd": 943,
+   "usd": 978,
    "fair_usd": 1383,
-   "pct_under": 31.8,
-   "usd_under": 440,
-   "link": "https://nft.hofgamer.com/mir4/nft/2380764"
+   "pct_under": 29.3,
+   "usd_under": 405,
+   "link": "https://nft.hofgamer.com/mir4/nft/2380845"
   }
  ]
 }
