@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 10:14",
+ "updated": "2026-12-20 11:01",
  "first_run": false,
  "budget_usd": 25000,
  "rule": "first seen in the last 24 hours, build score in top 20% of class, price at or under fair, at most $25000",
@@ -10,10 +10,10 @@
    "cls": "Arbalist",
    "ps": 725443,
    "build_score": 98,
-   "usd": 7558,
-   "fair_usd": 9950,
+   "usd": 7518,
+   "fair_usd": 9898,
    "pct_under": 24.0,
-   "usd_under": 2393,
+   "usd_under": 2380,
    "link": "https://nft.hofgamer.com/mir4/nft/2380637"
   },
   {
@@ -22,10 +22,10 @@
    "cls": "Arbalist",
    "ps": 666901,
    "build_score": 93,
-   "usd": 4921,
-   "fair_usd": 5811,
+   "usd": 4895,
+   "fair_usd": 5780,
    "pct_under": 15.3,
-   "usd_under": 889,
+   "usd_under": 885,
    "link": "https://nft.hofgamer.com/mir4/nft/2380788"
   },
   {
@@ -34,10 +34,10 @@
    "cls": "Warrior",
    "ps": 680028,
    "build_score": 89,
-   "usd": 2724,
-   "fair_usd": 4455,
+   "usd": 2710,
+   "fair_usd": 4431,
    "pct_under": 38.8,
-   "usd_under": 1730,
+   "usd_under": 1721,
    "link": "https://nft.hofgamer.com/mir4/nft/2380790"
   },
   {
@@ -46,10 +46,10 @@
    "cls": "Arbalist",
    "ps": 614775,
    "build_score": 85,
-   "usd": 2408,
-   "fair_usd": 3290,
+   "usd": 2395,
+   "fair_usd": 3272,
    "pct_under": 26.8,
-   "usd_under": 882,
+   "usd_under": 877,
    "link": "https://nft.hofgamer.com/mir4/nft/2380669"
   },
   {
@@ -58,10 +58,10 @@
    "cls": "Arbalist",
    "ps": 635153,
    "build_score": 84,
-   "usd": 3515,
-   "fair_usd": 4091,
+   "usd": 3497,
+   "fair_usd": 4069,
    "pct_under": 14.1,
-   "usd_under": 576,
+   "usd_under": 573,
    "link": "https://nft.hofgamer.com/mir4/nft/2380616"
   },
   {
@@ -70,10 +70,10 @@
    "cls": "Arbalist",
    "ps": 630128,
    "build_score": 83,
-   "usd": 2812,
-   "fair_usd": 3773,
+   "usd": 2797,
+   "fair_usd": 3754,
    "pct_under": 25.5,
-   "usd_under": 961,
+   "usd_under": 956,
    "link": "https://nft.hofgamer.com/mir4/nft/2380766"
   },
   {
@@ -82,10 +82,10 @@
    "cls": "Warrior",
    "ps": 554816,
    "build_score": 81,
-   "usd": 949,
-   "fair_usd": 1392,
+   "usd": 944,
+   "fair_usd": 1385,
    "pct_under": 31.8,
-   "usd_under": 443,
+   "usd_under": 440,
    "link": "https://nft.hofgamer.com/mir4/nft/2380764"
   }
  ]
