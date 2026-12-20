@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 04:11",
+ "updated": "2026-12-20 06:49",
  "first_run": false,
  "budget_usd": 25000,
  "rule": "first seen in the last 24 hours, build score in top 20% of class, price at or under fair, at most $25000",
@@ -10,10 +10,10 @@
    "cls": "Arbalist",
    "ps": 725443,
    "build_score": 98,
-   "usd": 7265,
-   "fair_usd": 9777,
+   "usd": 7544,
+   "fair_usd": 10152,
    "pct_under": 25.7,
-   "usd_under": 2512,
+   "usd_under": 2609,
    "link": "https://nft.hofgamer.com/mir4/nft/2380637"
   },
   {
@@ -22,10 +22,10 @@
    "cls": "Taoist",
    "ps": 630032,
    "build_score": 87,
-   "usd": 2703,
-   "fair_usd": 2912,
+   "usd": 2807,
+   "fair_usd": 3024,
    "pct_under": 7.2,
-   "usd_under": 209,
+   "usd_under": 217,
    "link": "https://nft.hofgamer.com/mir4/nft/2380683"
   },
   {
@@ -33,11 +33,11 @@
    "name": "丶 ҉ Seidy丶 ҉",
    "cls": "Arbalist",
    "ps": 614775,
-   "build_score": 84,
-   "usd": 2315,
-   "fair_usd": 3306,
+   "build_score": 85,
+   "usd": 2404,
+   "fair_usd": 3433,
    "pct_under": 30.0,
-   "usd_under": 992,
+   "usd_under": 1030,
    "link": "https://nft.hofgamer.com/mir4/nft/2380669"
   },
   {
@@ -46,23 +46,23 @@
    "cls": "Arbalist",
    "ps": 635153,
    "build_score": 84,
-   "usd": 3379,
-   "fair_usd": 4071,
+   "usd": 3509,
+   "fair_usd": 4227,
    "pct_under": 17.0,
-   "usd_under": 692,
+   "usd_under": 719,
    "link": "https://nft.hofgamer.com/mir4/nft/2380616"
   },
   {
-   "id": 2380546,
+   "id": 2380721,
    "name": "85sklr65Ceva",
    "cls": "Warrior",
    "ps": 554816,
    "build_score": 82,
-   "usd": 1014,
-   "fair_usd": 1351,
-   "pct_under": 25.0,
-   "usd_under": 337,
-   "link": "https://nft.hofgamer.com/mir4/nft/2380546"
+   "usd": 982,
+   "fair_usd": 1403,
+   "pct_under": 30.0,
+   "usd_under": 421,
+   "link": "https://nft.hofgamer.com/mir4/nft/2380721"
   },
   {
    "id": 2380351,
@@ -70,11 +70,23 @@
    "cls": "Warrior",
    "ps": 580291,
    "build_score": 75,
-   "usd": 1293,
-   "fair_usd": 1511,
+   "usd": 1342,
+   "fair_usd": 1568,
    "pct_under": 14.4,
-   "usd_under": 218,
+   "usd_under": 226,
    "link": "https://nft.hofgamer.com/mir4/nft/2380351"
+  },
+  {
+   "id": 2380705,
+   "name": "Serra ツ",
+   "cls": "Warrior",
+   "ps": 600631,
+   "build_score": 73,
+   "usd": 1930,
+   "fair_usd": 2024,
+   "pct_under": 4.6,
+   "usd_under": 94,
+   "link": "https://nft.hofgamer.com/mir4/nft/2380705"
   }
  ]
 }
