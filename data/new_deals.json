@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 21:48",
+ "updated": "2026-12-21 00:04",
  "first_run": false,
  "budget_usd": 25000,
  "rule": "first seen in the last 24 hours, build score in top 20% of class, price at or under fair, at most $25000",
@@ -10,10 +10,10 @@
    "cls": "Arbalist",
    "ps": 725443,
    "build_score": 98,
-   "usd": 7503,
-   "fair_usd": 10580,
-   "pct_under": 29.1,
-   "usd_under": 3077,
+   "usd": 7582,
+   "fair_usd": 10014,
+   "pct_under": 24.3,
+   "usd_under": 2432,
    "link": "https://nft.hofgamer.com/mir4/nft/2380637"
   },
   {
@@ -21,11 +21,11 @@
    "name": "DC triloke",
    "cls": "Arbalist",
    "ps": 666901,
-   "build_score": 92,
-   "usd": 4886,
-   "fair_usd": 5983,
-   "pct_under": 18.3,
-   "usd_under": 1097,
+   "build_score": 93,
+   "usd": 4937,
+   "fair_usd": 5733,
+   "pct_under": 13.9,
+   "usd_under": 796,
    "link": "https://nft.hofgamer.com/mir4/nft/2380788"
   },
   {
@@ -34,10 +34,10 @@
    "cls": "Warrior",
    "ps": 680028,
    "build_score": 89,
-   "usd": 2618,
-   "fair_usd": 4661,
-   "pct_under": 43.8,
-   "usd_under": 2044,
+   "usd": 2645,
+   "fair_usd": 4442,
+   "pct_under": 40.5,
+   "usd_under": 1797,
    "link": "https://nft.hofgamer.com/mir4/nft/2380957"
   },
   {
@@ -46,10 +46,10 @@
    "cls": "Arbalist",
    "ps": 643671,
    "build_score": 86,
-   "usd": 3473,
-   "fair_usd": 4849,
-   "pct_under": 28.4,
-   "usd_under": 1376,
+   "usd": 3509,
+   "fair_usd": 4083,
+   "pct_under": 14.1,
+   "usd_under": 574,
    "link": "https://nft.hofgamer.com/mir4/nft/2380834"
   },
   {
@@ -58,23 +58,23 @@
    "cls": "Arbalist",
    "ps": 614775,
    "build_score": 85,
-   "usd": 2269,
-   "fair_usd": 3402,
-   "pct_under": 33.3,
-   "usd_under": 1133,
+   "usd": 2292,
+   "fair_usd": 3557,
+   "pct_under": 35.6,
+   "usd_under": 1265,
    "link": "https://nft.hofgamer.com/mir4/nft/2380919"
   },
   {
-   "id": 2380616,
+   "id": 2380986,
    "name": "I'm Free ヅ",
    "cls": "Arbalist",
    "ps": 635153,
    "build_score": 84,
-   "usd": 3490,
-   "fair_usd": 4434,
-   "pct_under": 21.3,
-   "usd_under": 944,
-   "link": "https://nft.hofgamer.com/mir4/nft/2380616"
+   "usd": 3174,
+   "fair_usd": 4181,
+   "pct_under": 24.1,
+   "usd_under": 1008,
+   "link": "https://nft.hofgamer.com/mir4/nft/2380986"
   },
   {
    "id": 2380931,
@@ -82,23 +82,23 @@
    "cls": "Sorcerer",
    "ps": 603904,
    "build_score": 83,
-   "usd": 1745,
-   "fair_usd": 2091,
-   "pct_under": 16.5,
-   "usd_under": 346,
+   "usd": 1763,
+   "fair_usd": 1992,
+   "pct_under": 11.5,
+   "usd_under": 229,
    "link": "https://nft.hofgamer.com/mir4/nft/2380931"
   },
   {
-   "id": 2380942,
+   "id": 2380997,
    "name": "85sklr65Ceva",
    "cls": "Warrior",
    "ps": 554816,
    "build_score": 81,
-   "usd": 942,
-   "fair_usd": 1369,
-   "pct_under": 31.2,
-   "usd_under": 427,
-   "link": "https://nft.hofgamer.com/mir4/nft/2380942"
+   "usd": 935,
+   "fair_usd": 1381,
+   "pct_under": 32.3,
+   "usd_under": 447,
+   "link": "https://nft.hofgamer.com/mir4/nft/2380997"
   }
  ]
 }
