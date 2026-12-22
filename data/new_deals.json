@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 06:59",
+ "updated": "2026-12-22 07:29",
  "first_run": false,
  "budget_usd": 25000,
  "rule": "first seen in the last 24 hours, build score in top 20% of class, price at or under fair, at most $25000",
@@ -10,10 +10,10 @@
    "cls": "Arbalist",
    "ps": 725443,
    "build_score": 98,
-   "usd": 7081,
-   "fair_usd": 9295,
+   "usd": 7030,
+   "fair_usd": 9227,
    "pct_under": 23.8,
-   "usd_under": 2214,
+   "usd_under": 2198,
    "link": "https://nft.hofgamer.com/mir4/nft/2381126"
   },
   {
@@ -22,23 +22,11 @@
    "cls": "Lancer",
    "ps": 723560,
    "build_score": 92,
-   "usd": 6407,
-   "fair_usd": 9076,
+   "usd": 6360,
+   "fair_usd": 9010,
    "pct_under": 29.4,
-   "usd_under": 2669,
+   "usd_under": 2650,
    "link": "https://nft.hofgamer.com/mir4/nft/2381104"
-  },
-  {
-   "id": 2381093,
-   "name": "BalanceBUild",
-   "cls": "Warrior",
-   "ps": 680028,
-   "build_score": 88,
-   "usd": 3709,
-   "fair_usd": 4207,
-   "pct_under": 11.8,
-   "usd_under": 498,
-   "link": "https://nft.hofgamer.com/mir4/nft/2381093"
   },
   {
    "id": 2381097,
@@ -46,10 +34,10 @@
    "cls": "Arbalist",
    "ps": 635153,
    "build_score": 84,
-   "usd": 3709,
-   "fair_usd": 3828,
+   "usd": 3682,
+   "fair_usd": 3800,
    "pct_under": 3.1,
-   "usd_under": 119,
+   "usd_under": 118,
    "link": "https://nft.hofgamer.com/mir4/nft/2381097"
   }
  ]
