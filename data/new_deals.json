@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-23 16:45",
+ "updated": "2026-12-23 18:04",
  "first_run": false,
  "budget_usd": 25000,
  "rule": "first seen in the last 24 hours, build score in top 20% of class, price at or under fair, at most $25000",
- "deals": []
+ "deals": [
+  {
+   "id": 2381285,
+   "name": "TemuTao",
+   "cls": "Taoist",
+   "ps": 665442,
+   "build_score": 88,
+   "usd": 3804,
+   "fair_usd": 4146,
+   "pct_under": 8.3,
+   "usd_under": 342,
+   "link": "https://nft.hofgamer.com/mir4/nft/2381285"
+  }
+ ]
 }
