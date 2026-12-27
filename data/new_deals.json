@@ -1,56 +1,7 @@
 {
- "updated": "2026-12-27 02:06",
+ "updated": "2026-12-27 09:25",
  "first_run": false,
  "budget_usd": 25000,
  "rule": "first seen in the last 24 hours, build score in top 20% of class, price at or under fair, at most $25000",
- "deals": [
-  {
-   "id": 2381667,
-   "name": "DC druumaaz",
-   "cls": "Arbalist",
-   "ps": 780013,
-   "build_score": 100,
-   "usd": 10664,
-   "fair_usd": 12030,
-   "pct_under": 11.3,
-   "usd_under": 1365,
-   "link": "https://nft.hofgamer.com/mir4/nft/2381667"
-  },
-  {
-   "id": 2381104,
-   "name": "melkor7017DC",
-   "cls": "Lancer",
-   "ps": 723560,
-   "build_score": 93,
-   "usd": 5708,
-   "fair_usd": 7387,
-   "pct_under": 22.7,
-   "usd_under": 1679,
-   "link": "https://nft.hofgamer.com/mir4/nft/2381104"
-  },
-  {
-   "id": 2379833,
-   "name": "TNT Qwarrior",
-   "cls": "Sorcerer",
-   "ps": 705366,
-   "build_score": 92,
-   "usd": 5007,
-   "fair_usd": 5618,
-   "pct_under": 10.9,
-   "usd_under": 611,
-   "link": "https://nft.hofgamer.com/mir4/nft/2379833"
-  },
-  {
-   "id": 2381407,
-   "name": "CritShotT",
-   "cls": "Arbalist",
-   "ps": 643671,
-   "build_score": 86,
-   "usd": 2944,
-   "fair_usd": 2986,
-   "pct_under": 1.4,
-   "usd_under": 42,
-   "link": "https://nft.hofgamer.com/mir4/nft/2381407"
-  }
- ]
+ "deals": []
 }
