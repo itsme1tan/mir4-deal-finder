@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-27 09:25",
+ "updated": "2026-12-27 13:58",
  "first_run": false,
  "budget_usd": 25000,
  "rule": "first seen in the last 24 hours, build score in top 20% of class, price at or under fair, at most $25000",
- "deals": []
+ "deals": [
+  {
+   "id": 2381856,
+   "name": "melkor7017DC",
+   "cls": "Lancer",
+   "ps": 723560,
+   "build_score": 93,
+   "usd": 5550,
+   "fair_usd": 7308,
+   "pct_under": 24.1,
+   "usd_under": 1758,
+   "link": "https://nft.hofgamer.com/mir4/nft/2381856"
+  }
+ ]
 }
