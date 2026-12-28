@@ -1,20 +1,32 @@
 {
- "updated": "2026-12-28 01:07",
+ "updated": "2026-12-28 12:18",
  "first_run": false,
  "budget_usd": 25000,
  "rule": "first seen in the last 24 hours, build score in top 20% of class, price at or under fair, at most $25000",
  "deals": [
   {
-   "id": 2381919,
+   "id": 2381962,
    "name": "12of15PetMyt",
    "cls": "Arbalist",
    "ps": 809219,
-   "build_score": 98,
-   "usd": 11722,
-   "fair_usd": 14136,
+   "build_score": 97,
+   "usd": 11343,
+   "fair_usd": 13679,
    "pct_under": 17.1,
-   "usd_under": 2414,
-   "link": "https://nft.hofgamer.com/mir4/nft/2381919"
+   "usd_under": 2336,
+   "link": "https://nft.hofgamer.com/mir4/nft/2381962"
+  },
+  {
+   "id": 2381987,
+   "name": "Fake Print ッ",
+   "cls": "Arbalist",
+   "ps": 628682,
+   "build_score": 94,
+   "usd": 2552,
+   "fair_usd": 2952,
+   "pct_under": 13.5,
+   "usd_under": 400,
+   "link": "https://nft.hofgamer.com/mir4/nft/2381987"
   },
   {
    "id": 2381856,
@@ -22,10 +34,10 @@
    "cls": "Lancer",
    "ps": 723560,
    "build_score": 93,
-   "usd": 5494,
-   "fair_usd": 7240,
+   "usd": 5317,
+   "fair_usd": 7006,
    "pct_under": 24.1,
-   "usd_under": 1745,
+   "usd_under": 1689,
    "link": "https://nft.hofgamer.com/mir4/nft/2381856"
   }
  ]
