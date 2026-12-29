@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 12:18",
+ "updated": "2026-12-28 19:33",
  "first_run": false,
  "budget_usd": 25000,
  "rule": "first seen in the last 24 hours, build score in top 20% of class, price at or under fair, at most $25000",
@@ -10,10 +10,10 @@
    "cls": "Arbalist",
    "ps": 809219,
    "build_score": 97,
-   "usd": 11343,
-   "fair_usd": 13679,
-   "pct_under": 17.1,
-   "usd_under": 2336,
+   "usd": 11426,
+   "fair_usd": 13695,
+   "pct_under": 16.6,
+   "usd_under": 2269,
    "link": "https://nft.hofgamer.com/mir4/nft/2381962"
   },
   {
@@ -22,23 +22,35 @@
    "cls": "Arbalist",
    "ps": 628682,
    "build_score": 94,
-   "usd": 2552,
-   "fair_usd": 2952,
-   "pct_under": 13.5,
-   "usd_under": 400,
+   "usd": 2571,
+   "fair_usd": 2968,
+   "pct_under": 13.4,
+   "usd_under": 397,
    "link": "https://nft.hofgamer.com/mir4/nft/2381987"
   },
   {
-   "id": 2381856,
+   "id": 2382015,
+   "name": "让我看看你的力量Dmg",
+   "cls": "Arbalist",
+   "ps": 652070,
+   "build_score": 93,
+   "usd": 2857,
+   "fair_usd": 3013,
+   "pct_under": 5.2,
+   "usd_under": 157,
+   "link": "https://nft.hofgamer.com/mir4/nft/2382015"
+  },
+  {
+   "id": 2382008,
    "name": "melkor7017DC",
    "cls": "Lancer",
    "ps": 723560,
    "build_score": 93,
-   "usd": 5317,
-   "fair_usd": 7006,
-   "pct_under": 24.1,
-   "usd_under": 1689,
-   "link": "https://nft.hofgamer.com/mir4/nft/2381856"
+   "usd": 5713,
+   "fair_usd": 7058,
+   "pct_under": 19.1,
+   "usd_under": 1345,
+   "link": "https://nft.hofgamer.com/mir4/nft/2382008"
   }
  ]
 }
