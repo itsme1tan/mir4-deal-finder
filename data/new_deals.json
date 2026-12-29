@@ -1,44 +1,32 @@
 {
- "updated": "2026-12-28 19:33",
+ "updated": "2026-12-29 02:47",
  "first_run": false,
  "budget_usd": 25000,
  "rule": "first seen in the last 24 hours, build score in top 20% of class, price at or under fair, at most $25000",
  "deals": [
   {
-   "id": 2381962,
+   "id": 2382065,
    "name": "12of15PetMyt",
    "cls": "Arbalist",
    "ps": 809219,
-   "build_score": 97,
-   "usd": 11426,
-   "fair_usd": 13695,
-   "pct_under": 16.6,
-   "usd_under": 2269,
-   "link": "https://nft.hofgamer.com/mir4/nft/2381962"
+   "build_score": 98,
+   "usd": 10583,
+   "fair_usd": 13890,
+   "pct_under": 23.8,
+   "usd_under": 3307,
+   "link": "https://nft.hofgamer.com/mir4/nft/2382065"
   },
   {
    "id": 2381987,
    "name": "Fake Print ッ",
    "cls": "Arbalist",
    "ps": 628682,
-   "build_score": 94,
-   "usd": 2571,
-   "fair_usd": 2968,
-   "pct_under": 13.4,
-   "usd_under": 397,
+   "build_score": 95,
+   "usd": 2609,
+   "fair_usd": 2940,
+   "pct_under": 11.2,
+   "usd_under": 331,
    "link": "https://nft.hofgamer.com/mir4/nft/2381987"
-  },
-  {
-   "id": 2382015,
-   "name": "让我看看你的力量Dmg",
-   "cls": "Arbalist",
-   "ps": 652070,
-   "build_score": 93,
-   "usd": 2857,
-   "fair_usd": 3013,
-   "pct_under": 5.2,
-   "usd_under": 157,
-   "link": "https://nft.hofgamer.com/mir4/nft/2382015"
   },
   {
    "id": 2382008,
@@ -46,11 +34,23 @@
    "cls": "Lancer",
    "ps": 723560,
    "build_score": 93,
-   "usd": 5713,
-   "fair_usd": 7058,
-   "pct_under": 19.1,
-   "usd_under": 1345,
+   "usd": 5799,
+   "fair_usd": 7067,
+   "pct_under": 17.9,
+   "usd_under": 1268,
    "link": "https://nft.hofgamer.com/mir4/nft/2382008"
+  },
+  {
+   "id": 2382061,
+   "name": "ZeoHae3DF5IV",
+   "cls": "Arbalist",
+   "ps": 605555,
+   "build_score": 79,
+   "usd": 1921,
+   "fair_usd": 2013,
+   "pct_under": 4.6,
+   "usd_under": 93,
+   "link": "https://nft.hofgamer.com/mir4/nft/2382061"
   }
  ]
 }
