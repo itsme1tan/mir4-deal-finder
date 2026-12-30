@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-29 10:55",
+ "updated": "2026-12-29 16:32",
  "first_run": false,
  "budget_usd": 25000,
  "rule": "first seen in the last 24 hours, build score in top 20% of class, price at or under fair, at most $25000",
  "deals": [
   {
-   "id": 2382065,
+   "id": 2382135,
    "name": "12of15PetMyt",
    "cls": "Arbalist",
    "ps": 809219,
    "build_score": 98,
-   "usd": 10624,
-   "fair_usd": 13836,
-   "pct_under": 23.2,
-   "usd_under": 3212,
-   "link": "https://nft.hofgamer.com/mir4/nft/2382065"
+   "usd": 10213,
+   "fair_usd": 13870,
+   "pct_under": 26.4,
+   "usd_under": 3658,
+   "link": "https://nft.hofgamer.com/mir4/nft/2382135"
   },
   {
    "id": 2382008,
@@ -22,22 +22,34 @@
    "cls": "Lancer",
    "ps": 723560,
    "build_score": 93,
-   "usd": 5822,
-   "fair_usd": 7133,
-   "pct_under": 18.4,
-   "usd_under": 1312,
+   "usd": 5836,
+   "fair_usd": 7145,
+   "pct_under": 18.3,
+   "usd_under": 1309,
    "link": "https://nft.hofgamer.com/mir4/nft/2382008"
+  },
+  {
+   "id": 2382165,
+   "name": "CritShotT",
+   "cls": "Arbalist",
+   "ps": 643671,
+   "build_score": 86,
+   "usd": 2757,
+   "fair_usd": 2885,
+   "pct_under": 4.4,
+   "usd_under": 127,
+   "link": "https://nft.hofgamer.com/mir4/nft/2382165"
   },
   {
    "id": 2382061,
    "name": "ZeoHae3DF5IV",
    "cls": "Arbalist",
    "ps": 605555,
-   "build_score": 80,
-   "usd": 1928,
-   "fair_usd": 2034,
-   "pct_under": 5.2,
-   "usd_under": 105,
+   "build_score": 79,
+   "usd": 1933,
+   "fair_usd": 2098,
+   "pct_under": 7.9,
+   "usd_under": 165,
    "link": "https://nft.hofgamer.com/mir4/nft/2382061"
   }
  ]
