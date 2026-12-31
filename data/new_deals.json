@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 22:40",
+ "updated": "2026-12-31 07:04",
  "first_run": false,
  "budget_usd": 25000,
  "rule": "first seen in the last 24 hours, build score in top 20% of class, price at or under fair, at most $25000",
@@ -9,12 +9,24 @@
    "name": "melkor7017DC",
    "cls": "Lancer",
    "ps": 723560,
-   "build_score": 93,
-   "usd": 5672,
-   "fair_usd": 6204,
-   "pct_under": 8.6,
-   "usd_under": 532,
+   "build_score": 92,
+   "usd": 6037,
+   "fair_usd": 6642,
+   "pct_under": 9.1,
+   "usd_under": 605,
    "link": "https://nft.hofgamer.com/mir4/nft/2382245"
+  },
+  {
+   "id": 2382389,
+   "name": "乌拉丶Rko",
+   "cls": "Arbalist",
+   "ps": 715051,
+   "build_score": 91,
+   "usd": 5217,
+   "fair_usd": 5931,
+   "pct_under": 12.0,
+   "usd_under": 714,
+   "link": "https://nft.hofgamer.com/mir4/nft/2382389"
   }
  ]
 }
